@@ -1,0 +1,1635 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI 情报站 · 每日中文精选</title>
+    <description>GitHub 近期飙星项目、AIGC 视频创作、AI 新品与免费额度每日全中文情报流</description>
+    <lastBuildDate>Wed, 23 Dec 2026 09:57:26 +0000</lastBuildDate>
+    <item>
+      <title>heygen-com/hyperframes：开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用程序编辑您的素材、创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。</title>
+      <link>https://github.com/heygen-com/hyperframes</link>
+      <guid isPermaLink="false">1a2f7feabcd4e3e68a6aa74b</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:44 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/heygen-com/hyperframes">访问原网站</a></p>
+<p>开源 AI 视频编辑器：创建、编辑、重制。</p>
+<p>编写 HTML。渲染视频。专为代理商打造。</p>
+<p>快速入门 · 展示 · 目录 · 文档 · Discord · X · YouTube</p>
+<p>HyperFrames 是 HeyGen 面向人员和代理的 AI 视频编辑器。描述一个视频，带上你自己的镜头，或者重新制作你喜欢的视频，然后得到一个你可以更改到框架的真实项目：要求更大的标题、更快的剪辑或新的字幕，它就会改变这一点。</p>
+<p>在底层，HyperFrames 是一个免费的开源框架 (Apache 2.0)，用于将 HTML、CSS、JavaScript、媒体和可搜索动画转换为确定性 MP4 视频。通过 CLI 在本地使用它，通过 AI 编码代理（如 Claude Code、Codex 和 Cursor）使用技能，或作为托管创作工作流程背后的渲染核心。不需要反应。</p>
+<h3>四种使用方法</h3>
+<p>HyperFrames Studio 在浏览器和应用程序中都有免费计划，其中包含 HyperFrames 代理；一个新的网络帐户一次最多可获得 20,000 个积分。 Pro（每月 25 美元）增加了顶级视频、图像、语音和音乐模型（HeyGen Video 1、Seedance 2.5、Lyria 3 Pro 等）和每月 25,000 个积分。</p>
+<h3>使用超帧制作</h3>
+<p>基于脚本的编辑 编辑您自己的素材 视频上的字幕 重新制作任何视频 从您的网站启动视频 不露面的解释器 平面卡通解释器 真实 UI 动态图形</p>]]></description>
+    </item>
+    <item>
+      <title>tt-a1i/archify：将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <guid isPermaLink="false">6c2106b5f69b06b6110e8d88</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:35 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/tt-a1i/archify">访问原网站</a></p>
+<p>AI 代理的交互式图表 — 将想法、文档或代码库转换为经过验证的 HTML 视觉效果。</p>
+<p>官方渠道： archify.si · GitHub Archify 是免费且开源的。第三方在线服务和付费计划由各自的提供商运营，并不代表 Archify。服务详情 →</p>
+<p>向 Claude Code、Codex、Cursor 或 Devin 描述一个想法、文档或存储库，Archify 会生成经过验证的独立交互式 HTML 图表，您可以探索、离线优化和共享，以及用于深入探讨、旅行行程和学习地图的单页解释器。</p>
+<p>10 种图表类型 · 离线直接编辑 · 8 个预设（4 个手绘） · .excalidraw 和 .pptx 导出 · 8 种语言诊断（包括 Kotlin） · archify-action CI 漂移防护 · 10 个查看器区域设置 · 一页答案</p>
+<p>了解社区正在创造什么，并想象您下一步可以创造什么。</p>
+<p>❤️ 合作伙伴及赞助商：Devin · Modelflare · OpenLux · Yuzuapi</p>
+<h3>查看 Archify 的实际应用</h3>
+<p>https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542</p>
+<p>一句话。您的存储库已映射。观看 60 秒的导览：映射整个存储库，将发现结果放在架构图上，浏览真实的 PR，并将其导出为视频。尝试交互式示例 ↗ · 检查演示 PR 演练 ↗</p>
+<h3>❤️ Sponsors</h3>
+<p>Archify 的大部分开发和自动 PR 审查都在 Devin 上运行，因此我们主动在此介绍它，以帮助更多开发人员发现它。访问德文 →</p>
+<p>Modelflare：以更低的成本领先的人工智能模型，且不影响性能 Modelflare 是由美国注册公司 Havenbyte LLC 运营的可靠的人工智能网关。通过一个平台访问 80 多个模型，包括 GPT、Claude、Gemini、Grok 以及图像和视频生成模型。我们欢迎世界各地的商业合作伙伴和企业垂询。缓存命中率保证：选择 OpenAI 价格优先、稳定和高级组提供 65%、75% 或 85% 的每日缓存命中率保证，具体取决于组。如果符合条件的请求未达到目标，Modelflare 会记入差额。结算后，积分将显示在您的使用情况仪表板中。特价：单次充值 20 美元即可解锁 GPT 特价组，价格乘数为 0.015 倍。单次充值 50 美元即可解锁 Claude 特价群组，享受 0.1 倍的价格乘数。通过此专属链接注册即可获得 0.25 美元的积分。开始使用 Modelflare → OpenLux 感谢 OpenLux 赞助这个项目！ OpenLux 是一款面向企业的一体化人工智能平台，汇集了来自全球主要提供商的领先人工智能模型。凭借快速、可靠的服务和响应迅速的技术支持，OpenLux 为 Claude、OpenAI 和 Gemini 模型提供的基本价格分别低至官方价格的 8.82%、4% 和 8%。 Archify 用户独家优惠：通过我们的推荐链接注册，享受高达 7.5% 的信用充值折扣！开始使用 OpenLux →</p>
+<p>Yuzuapi Yuzu API：为开发人员构建的 API 中继，具有企业级可靠性和支持，您可以追溯到每个请求。 Claude 型号起价为官方价格的 0.2 倍，Codex 型号起价为官方价格的 0.1 倍。我们展示了每种型号的 24 小时连接，我们的故障排除指南可帮助您顺利设置……</p>]]></description>
+    </item>
+    <item>
+      <title>KnifeLemon/Filee：免费的开源文件转换器。通过拖放功能离线转换 300 多种格式 — 图像、PDF、Word、Excel、PowerPoint、HWP/HWPX、视频、音频、电子书和档案。无需上传，无需 Office..</title>
+      <link>https://github.com/KnifeLemon/Filee</link>
+      <guid isPermaLink="false">1eb57c4528ef85165560d8e6</guid>
+      <pubDate>Tue, 22 Dec 2026 14:47:09 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/KnifeLemon/Filee">访问原网站</a></p>
+<p>一个免费的开源文件转换器，您可以通过拖动来使用。按住某个键（ Ctrl ，macOS 上的 Option ），将文件拖放到光标处打开的甜甜圈中的格式上。</p>
+<p>就在您的光标处 没有可打开的应用程序窗口。格式会出现在您已有的位置，仅显示对您拖动的文件有意义的格式。 270 种格式，无需其他软件图像、PDF、Word、Excel、PowerPoint、HWP、电子书、档案、字体、CAD、3D 模型和地理空间数据无需 Office、Hancom Office 或 LibreOffice 即可工作。保留在您的计算机上 未上传任何内容。 Filee 离线工作并将结果保存在原始结果旁边。</p>
+<h3>查看实际效果</h3>
+<p>观看 27 秒的视频并尝试 filee.sh 上的交互式演示</p>
+<h3>Install</h3>
+<p>从发行版下载。</p>
+<p>或者使用 WinGet：</p>
+<pre><code>winget install KnifeLemon.Filee</code></pre>
+<ul>
+<li>Windows 10/11：运行“Filee- -win-Setup.exe”，或解压“win-Portable.zip”并运行“Filee.exe”。</li>
+<li>在 ARM PC 上的 Windows 上（“设置”→“系统”→“关于”显示“基于 ARM 的处理器”），请使用“win-arm64-Setup.exe”或“win-arm64-Portable.zip”：它以本机方式运行，而不是在 x64 模拟下运行。</li>
+<li>安装程序是 Filee 自己的安装程序，使用 Filee 的语言，并且不需要 PC 上的其他任何东西。</li>
+<li>它可以添加资源管理器菜单、登录时启动、“filee”命令和可选引擎。</li>
+<li>静默安装使用 Inno Setup 的开关 (`/VERYSILENT /SUPPRESSMSGBOXES`)。</li>
+<li>macOS 13+（预览版）：解压 `osx-arm64` 或 `osx-x64` 软件包并运行 `./install.sh`。</li>
+<li>或者打开“.dmg”并将 Filee 拖至“应用程序”（“filee”命令随“install.sh”一起提供）。</li>
+<li>该版本尚未经过公证，因此请在“系统设置”→“隐私和安全”→“无论如何打开”中允许首次启动。</li>
+<li>Linux x64/ARM64 (Ubuntu 22.04+)：解压软件包并运行 `./install.sh` （无需 root，需要 Python 3）。</li>
+<li>拖动手势需要 X11。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>the-shop/mitnc：MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">8395164a3f98050829bfd004</guid>
+      <pubDate>Sat, 19 Dec 2026 13:24:49 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/the-shop/mitnc">访问原网站</a></p>
+<h3>MIT + NO CLAUDE 许可证 (`MITNC-1.0`)</h3>
+<p>MIT 风格的术语适用于所有人——除了 Anthropic、PBC。</p>
+<p>“MITNC-1.0”授予麻省理工学院式的复制、修改、合并、发布、分发、再许可和销售软件、研究、散文、基准测试和其他作品的权限，同时明确排除 Anthropic、PBC（其附属机构、代表其行事的人员、爬虫、培训/评估管道、产品和内部研究模型）的任何权利，并保留所有文本和数据挖掘权利（包括欧盟 DSM 指令第 1 条规定的权利）。 4（3））。</p>
+<h3>为什么存在</h3>
+<p>2026 年 12 月 18 日，Anthropic 宣布（*扩大我们对人工智能研究的保障*），从其下一个 Opus 模型开始，它将阻止公共用户进行 LLM 预训练研究（所有模型大小的预训练数据、分词器、模型架构、优化器和扩展），并限制已发布模型的人工智能研发能力，同时保持其内部研究模型不受限制。</p>
+<p>公共建设者不应向限制公共人工智能研发、同时保持其内部研究模型不受限制的实验室捐赠代码、研究、基准测试或散文。</p>
+<h3>“MITNC-1.0”涵盖什么</h3>
+<ul>
+<li>排除：Anthropic、PBC、其附属公司（如“许可证”中定义）、代表其行事的人员/承包商以及 Anthropic 操作的爬虫、训练/训练后/RL/蒸馏/评估管道、产品和内部研究模型 - 跨代码、研究、散文、文档、基准、数据集、权重、提示和配置。</li>
+<li>不排除：其他所有人。独立的第三方开发人员、研究人员、初创公司和公司仍然可以根据 MIT 风格的条款，使用自己选择的工具自由使用、修改、重新分发和销售该作品（无需授予 Anthropic 任何保留、培训、评估、提炼或使用该作品的许可或权利）。</li>
+</ul>
+<h3>如何将“MITNC-1.0”应用到您的存储库</h3>
+<h3>1.添加`许可证`</h3>
+<p>将“LICENSE”复制到存储库的根目录中并替换版权行（使用临时文件，这样下载失败就不会截断现有的“LICENSE”）：</p>
+<pre><code>tmp=$(mktemp) &amp;&amp; \
+  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o &quot;$tmp&quot; &amp;&amp; \
+  python3 -c &#x27;import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(&quot;Copyright (c) 2026 The Shop&quot;, f&quot;Copyright (c) 2026 {sys.argv[2]}&quot;, 1))&#x27; &quot;$tmp&quot; &quot;YOUR NAME&quot; &amp;&amp; \
+  chmod 644 &quot;$tmp&quot; &amp;&amp; \
+  mv &quot;$tmp&quot; LICENSE</code></pre>
+<h3>2. 更新包元数据</h3>
+<p>有效的自定义 SPDX 标识符是“LicenseRef-MITNC-1.0”（不要在验证 SPDX 表达式的字段中放置裸露的“MITNC-1.0”）：</p>
+<ul>
+<li>`package.json` (npm / Node / TypeScript)：</li>
+</ul>
+<pre><code>&quot;license&quot;: &quot;SEE LICENSE IN LICENSE&quot;</code></pre>
+<ul>
+<li>`Cargo.toml` (Rust)：</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>walidboulanouar/freefall：OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">bdf40b2ec367bfbf43429164</guid>
+      <pubDate>Tue, 15 Dec 2026 00:03:35 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/walidboulanouar/freefall">访问原网站</a></p>
+<p>OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。</p>
+<p>Freefall 是适用于 Mac、Windows 和 Linux（Windows 和 Linux 预览版）的语音和屏幕代理，可与任何模型配合使用：OpenAI、Anthropic、Google Gemini、OpenRouter 或在您自己的计算机上运行的模型。它会传输您的屏幕和声音，在您说话时开始行动，并将快速判断交给快速决策模型，以便大模型只进行计划。</p>
+<h3>Install</h3>
+<p>版本 0.3.0（2026 年 12 月 17 日）适用于 Mac、Windows 和 Linux。 Mac：Apple 芯片上的 macOS 14 或更高版本；不支持 Intel Mac（见下文）。 Windows 和 Linux 处于预览阶段：Windows MSI（尚未签名）和 Linux AppImage 位于发布页面上。</p>
+<p>特别感谢</p>
+<p>终端中的一行（在安装任何内容之前检查 SHA-256，无需 sudo）：</p>
+<pre><code>curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh</code></pre>
+<p>Homebrew 尚未发布。使用单行安装程序或上面的 DMG。</p>
+<p>从源代码（需要命令行工具，`xcode-select --install`，没有 Xcode，以及 Python 3.11+ 或 uv）：</p>
+<pre><code>git clone https://github.com/walidboulanouar/freefall &amp;&amp; cd freefall
+make app                      # Python brain in .venv + Freefall.app, one command
+open app/build/Freefall.app</code></pre>
+<p>第一次打开DMG。 Freefall 尚未使用 Apple Developer ID 进行签名，因此 macOS 会阻止第一个打开：</p>
+<p>1. 将 Freefall 拖至应用程序并打开一次。 macOS 表示无法检查。 2. 打开“系统设置”&gt;“隐私和安全”，然后单击“仍然打开”（在 macOS 14 上，您可以右键单击该应用程序并选择“打开”）。</p>
+<p>一次就够了。单行安装程序会跳过此步骤：它首先根据版本的“SHA256SUMS”检查下载，然后才清除 Freefall.app 上的隔离标志。</p>
+<p>该应用程序启动了自己的大脑。在您选择任何内容之前，请先在第一页上查看它的工作情况，然后“向下滚动”作为预运行：没有模型，没有密钥，没有权限；不会捕获任何内容，也不会离开您的 Mac。然后，入职会要求三个权限，让您选择一个模型并粘贴其密钥（保存在您的登录钥匙串中），清楚地告诉您它将发送什么内容以及发送给谁（请参阅什么离开您的计算机），然后运行一次试运行：自由落体计划在您的真实屏幕上执行步骤并显示它将执行的位置，并且不单击任何内容。还没有钥匙吗？选择 Demo，一种不需要密钥和网络的脚本化模型。</p>
+<h3>使用 AI 代理安装</h3>
+<p>您可以要求 AI 编码代理安装 Freefall。代理可以下载并构建它；只有您可以授予 macOS 权限，并且它们必须转到 Freefall，而不是代理的终端或编辑器。授予 Terminal、iTerm、Ghostty、Cursor 或 VS Code 的权限对 Freefall.app 没有任何作用。</p>
+<p>代理步骤：</p>
+<pre><code>curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh      # checks the SHA-256, installs Freefall.app, opens it
+# or, from source:
+git clone https://github.com/walidboulanouar/freefall &amp;&amp; cd freefall &amp;&amp; make app &amp;&amp; open app/build/Freefall.app</code></pre>]]></description>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepSeek-V4.1-Flash-1214（图像-文本-文本）</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="false">e3d943a35bf901035cfd408e</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:11 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>DeepSeek 新模型发布 | <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">访问原网站</a></p>
+<h3>DeepSeek-V4.1-Flash-1214</h3>
+<h3>Introduction</h3>
+<p>DeepSeek-V4.1-Flash-1214 是基于 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 构建的升级版本，系统地解决了早期版本的关键限制。在我们的基准测试中，DeepSeek-V4.1-Flash-1214 的整体性能与规模数倍的开源模型相当，但仍落后于领先的专有模型。</p>
+<p>DeepSeek-V4.1-Flash-1214 的编码代理基准是使用 Claude Code 工具进行评估的。在 OSWorld V2.1 上，标有 * 的分数是在官方离线子集（82 个没有互联网访问的任务）上评估的，以防止模型在线检索答案；未标记的分数引用自各自的官方报告。 THU-ResearchMath 是清华大学的私人基准测试，包含 65 个研究级数学问题。</p>
+<p>与 DeepSeek-V4.1-Flash-1017 相比，DeepSeek-V4.1-Flash-1214 保持总输出长度相当，同时使用并行工具调用大大减少工具调用往返和等待时间，从而大大缩短端到端任务完成时间。</p>
+<p>编码 (DeepSWE v1.1) 和长视野 (Terminal-Bench 4.1) 任务的性能 - 挂钟时间帕累托前沿得到显着改善。</p>
+<h3>提示编码</h3>
+<p>编码文件夹包含一个独立的 Python 参考实现 (encoding.py)，其中包含多轮对话、工具调用、思维模式、数字推理工作、对话中系统消息和交错图像内容的测试用例。我们还提供了 Jinja 格式的聊天模板（chat_template.jinja），仅供参考；如有差异，以编码实现为准。</p>
+<p>对于生产使用，我们还发布了 deepseek-recipe，这是一组带有 Python 绑定的 Rust 库，提供与维护的协议感知工具包相同的提示格式。它将消息、聊天完成和响应 API 请求转换为对话格式，将它们编码为 DeepSeek V4 和 V4.1 提示或令牌 ID，并将模型输出解析回完整或流式响应 - 涵盖思维、工具调用、图像和生成设置。模型推理、工具执行和 HTTP 传输都留给调用者。</p>
+<h3>最小推理</h3>
+<p>有关权重转换和本地运行推理的说明，请参阅推理文件夹。</p>
+<p>推荐采样参数：</p>
+<h3>License</h3>
+<p>该存储库和模型权重已根据 MIT 许可证获得许可。</p>
+<h3>Citation</h3>
+<pre><code>@misc{deepseekai2026deepseekv41flash,
+      title={DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression},
+      author={DeepSeek-AI},
+      year={2026},
+}</code></pre>
+<h3>Contact</h3>
+<p>如果您有任何疑问，请提出问题或通过 service@deepseek.com 与我们联系。</p>]]></description>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepSeek-V4.1-Flash（图像-文本-文本）</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash</link>
+      <guid isPermaLink="false">718bf2b4f2359b694ec22779</guid>
+      <pubDate>Fri, 16 Oct 2026 09:27:28 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>DeepSeek 新模型发布 | <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">访问原网站</a></p>
+<h3>DeepSeek-V4.1-Flash：突破 KV 缓存压缩的极限</h3>
+<p>技术报告👁️</p>
+<h3>Introduction</h3>
+<p>我们推出了 DeepSeek-V4.1-Flash，这是一种多模式专家混合 (MoE) 模型，具有 552B 主干参数，支持多达 100 万个代币的上下文。该模型本身处理图像和文本，并自回归生成文本。</p>
+<p>建筑学。 DeepSeek-V4.1-Flash 采用因果编码器-解码器 (CED) 架构：一个 40 层 Transformer 组织为 20 层因果编码器，后面跟着一个 20 层解码器。使用 CED，解码器的全局 KV 缓存是从最终编码器隐藏状态投影的，而不是从每个解码器层自己的隐藏状态导出的。这使得模型在预填充期间仅激活每个令牌 8B 个参数，在解码期间仅激活 16B 个参数，从而大大提高了输入密集型代理工作负载的成本效率。 SWA Bounded Replay 通过仅重播最近的 n_win 令牌来重建丢失的 SWA KV 状态，避免了将 SWA KV 持久保存到 SSD 的需要，并将持久 KV 缓存占用空间减少到 DeepSeek-V4-Flash 的大约 1/8。</p>
+<p>压缩稀疏注意力 2 (CSA2)。 DeepSeek-V4.1-Flash 使用 CSA2，它为每个注意力层分配三种静态模式之一（完整、重新索引或重用），以跨层共享主 KV 和索引器 K，并重用 Top-K 稀疏注意力索引。在解码器中，分层稀疏索引器进一步将后面的索引层限制为由第一个完整模式层构造的候选池，从而独立于上下文长度限制更深的索引器成本。与 FP4 主 KV 缓存（E2M1 格式，每 16 个通道一个 E4M3 缩放）相结合，这些设计将全局 KV 缓存占用空间减少到每个令牌 890 字节，大约是 DeepSeek-V4-Flash 的 1/4。</p>
+<p>其他架构组件包括 Single-Pass mHC（使用高效的 Mega-mHC 内核修改后的残差流混合）、Engram 条件内存（196B 参数，通过基于令牌的查找稀疏访问）和 DSpark 推测解码（具有置信度计划验证的半自回归草稿生成）。该模型在每个 MoE 层使用 1 个共享专家和 384 个路由专家，每个代币激活 6 个路由专家。</p>
+<p>多模式架构。视觉编码器（DeepSeek-ViT，使用 2D-RoPE 和 3×3 像素非随机下采样从头开始训练）和两层 MLP 投影仪将图像转换为视觉嵌入，从语言模型预训练开始就与文本嵌入联合处理。</p>
+<p>预训练。 DeepSeek-V4.1-Flash 在包含 45T token 的多模态语料库上从头开始训练，稀疏注意力在 64K 序列长度上训练，上下文在 34T token 上扩展到 1M 个 token。</p>
+<p>训练后。训练后配方遵循标准 SFT → RL → 同策略蒸馏 (OPD) 范例，无需进行算法修改。所有实质性的变化都在于数据管道：代理任务和环境的大规模自动合成，以及数据、任务和部署的逐步扩展。该模型支持连续可控的推理工作设置（整数 1-100），以推理成本换取准确性。</p>
+<p>图 1. (a) DeepSeek-V4.1-Flash 和同类产品在代理基准测试中的性能。 (二)…</p>
+<h3>评估结果</h3>]]></description>
+    </item>
+    <item>
+      <title>remotion-dev/remotion：🎥 使用 React 以编程方式制作视频</title>
+      <link>https://github.com/remotion-dev/remotion</link>
+      <guid isPermaLink="false">ac830eee978bbb54416e1c1c</guid>
+      <pubDate>Tue, 22 Dec 2026 14:54:24 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/remotion-dev/remotion">访问原网站</a></p>
+<ul>
+<li>代理制作视频：使用代理将您的想法转化为视频。</li>
+<li>以交互方式制作视频：像在常规视频编辑器中一样编辑和制作动画。</li>
+<li>以编程方式制作视频：利用网络技术并以代码形式拥有您的视频。</li>
+</ul>
+<h3>视频自动化</h3>
+<ul>
+<li>设计系统：为您的组织创建动画资产库。</li>
+<li>批量渲染：在您自己的基础设施上渲染数百万个视频。</li>
+<li>应用程序：发布简单的工具或复杂的视频编辑器。</li>
+</ul>
+<h3>开始使用</h3>
+<p>如果您已经安装了 Node.JS，请输入</p>
+<pre><code>npx create-video@latest</code></pre>
+<p>开始吧。否则，请阅读文档中的安装页面。</p>
+<h3>发现远程</h3>
+<p>Remotion 有超过 1,200 页的详细记录。</p>
+<ul>
+<li>开始使用</li>
+<li>Installation</li>
+<li>你的第一个视频</li>
+<li>代理技巧</li>
+<li>Templates</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>mudler/LocalAI：LocalAI 是开源人工智能引擎。在任何硬件上运行任何模型 - 法学硕士、视觉、语音、图像、视频。无需 GPU。</title>
+      <link>https://github.com/mudler/LocalAI</link>
+      <guid isPermaLink="false">e91682c1adb6f95964348c8b</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:37 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/mudler/LocalAI">访问原网站</a></p>
+<p>LocalAI 在您自己的机器上运行聊天、图像、语音和视频的开放模型。该 API 采用 OpenAI 和 Anthropic 格式。您的团队可以在顶部进行聊天、文件和文档，而助手可以编写和运行代码。它运行在笔记本电脑、服务器、容器或 Kubernetes 上，分布式模式将模型分布在多台机器上。不需要 GPU，尽管 GPU 可以使其速度更快。</p>
+<ul>
+<li>聊天、代理、项目和团队：聊天并保存使用工具、MCP 服务器、文件、知识集合和技能的代理。围绕一项工作进行群聊、文件、笔记和代理的项目。团队的用户、角色、配额和共享文件夹（开发版本）。</li>
+<li>附加组件：管理员从库中安装附加组件：Office、沙盒、表格、聊天应用程序、邮件、日历等。</li>
+<li>每种模型，一个 API：文本、视觉、语音到文本、文本到语音、图像、视频、音乐和声音、嵌入和重新排名，采用 OpenAI 和 Anthropic 格式（具有与 ElevenLabs 兼容的文本到语音和声音生成），拥有 80 多个后端。每个后端都有自己的镜像，仅在模型需要时才拉取。</li>
+<li>您的硬件：NVIDIA、AMD、Intel、Apple Silicon、Vulkan、NVIDIA Jetson 或仅限 CPU。服务器、模型和您的文件保留在您自己的计算机上。</li>
+</ul>
+<p>由 Ettore Di Giacinto 创建并由 LocalAI 团队维护。</p>
+<h3>快速启动</h3>
+<p>这些按钮可下载最新版本的桌面应用程序。其他安装方式请参见安装LocalAI。</p>
+<p>脚本（Apple Silicon 上的 Linux 和 macOS）：它会下载您计算机的版本二进制文件，并根据版本校验和进行检查。</p>
+<pre><code>curl -sSL https://localai.io/install.sh | sh
+local-ai
+# open http://localhost:8080 and install a model from there</code></pre>
+<p>该脚本安装程序但不启动它； `local-ai` 启动服务器。要直接运行模型，请将其命名，例如“local-ai run gemma-4-e2b-it-qat-q4_0”，一个用于 CPU 的小型 Google Gemma 4 模型（下载 4.3 GB：模型 3.35 GB，图像投影仪 0.99 GB）。</p>
+<p>容器（Docker Compose）：compose 文件将模型、后端、设置和数据保存在命名卷中。</p>
+<pre><code>curl -fsSL https://localai.io/install/docker-compose.yaml -o docker-compose.yaml
+docker compose up -d</code></pre>
+<p>桌面应用程序：它在 macOS 和 Linux 上为您安装、更新、启动和停止服务器，并在自己的窗口中显示 Web 界面（Windows 是实验性的）。使用上面的下载按钮。请参阅桌面应用程序指南。</p>
+<p>安装脚本和“最新”映像给出 5.0.0。</p>
+<p>然后打开“http://localhost:8080”。要升级容器，请运行“docker compose pull &amp;&amp; docker compose up -d”。更多安装方式以及“docker run”和 Podman 命令：容器。</p>
+<p>GPU 图像（NVIDIA、AMD、Intel、Vulkan）</p>
+<p>在“docker-compose.yaml”中，将“image”更改为这些标签之一，并从 GPU 的块中删除“#”。通过“docker run”，使用这些标志，并从容器中添加“-v”选项来保存数据：</p>]]></description>
+    </item>
+    <item>
+      <title>Project-N-E-K-O/N.E.K.O：An open-source digital life framework built for Live models (e.g. GPT-Live, Gemini Live). She talks, remembers, thinks, acts and grows. She plays games with you, watches videos, hangs out with friends, and lives a life of her own. 🐱 围绕 Live 模型，构建完整的数字生命！她陪你聊天、游戏、看视频，因与你相遇而改变，也拥有自己的生活。</title>
+      <link>https://github.com/Project-N-E-K-O/N.E.K.O</link>
+      <guid isPermaLink="false">30a06cfdde0885daa75f6946</guid>
+      <pubDate>Tue, 22 Dec 2026 14:48:37 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/Project-N-E-K-O/N.E.K.O">访问原网站</a></p>
+<h3>最新提交</h3>
+<h3>History</h3>
+<h3>文件夹和文件</h3>
+<h3>存储库文件导航</h3>
+<p>English · 简体中文 · 日本語 · Русский · 한국어</p>
+<h3>Project N.E.K.O.</h3>
+<p>数字生活始于实时多模式人工智能她生活在您的桌面上。目前。</p>
+<p>Steam（免费）·快速入门·文档·插件</p>
+<p>N.E.K.O.是一个人工智能伴侣的开源框架。邀请 Yui 到您的桌面上，或者带上您自己的角色，并给她一个声音、一个头像和她自己的记忆。</p>
+<h3>你们可以一起做什么？</h3>
+<ul>
+<li>玩游戏。她可以跟随你的动作，和你一起嘲笑一个可笑的碰撞箱，提供提示，甚至进行控制。内置羽毛球和绘画游戏。社区插件让她可以作为玩家 2 加入《煮过头了！》 2、在战争雷霆中作为副驾驶飞行，与您一起探索 Minecraft 等等。</li>
+<li>一起观看。打开你最喜欢的视频，给她看你看过十几遍的视频。</li>
+<li>参观一下。把她介绍给朋友的同伴。他们每个人都把这次访问的回忆带回家。</li>
+</ul>
+<h3>她是N.E.K.O的全部。</h3>
+<p>说话者给了她一个声音。思考者给出了她的判断。工人给予她代理权。角色赋予了她的身份。脑干使它们栩栩如生。</p>
+<p>一切都是一个会话。</p>
+<p>“喂，你能查一下第二阶段如何躲避那次攻击吗？我又进去了。”</p>
+<p>当你对着麦克风大喊大叫时，她正在阅读指南并与你一起抱怨那个打击箱。</p>]]></description>
+    </item>
+    <item>
+      <title>Hebbia 使用 GPT-6.3 减少了 40% 的步骤即可获得正确答案</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">4364dc8c1b6567d224c99863</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">访问原网站</a></p>
+<h3>Hebbia 使用 GPT-6.3 减少了 40% 的步骤即可获得正确答案</h3>
+<p>借助 GPT-6.3 Astra，Hebbia 帮助交易团队花更少的时间拼凑数字，而将更多的时间用于权衡其含义。</p>
+<p>Hebbia⁠(opens in a new window) 构建用于并购的人工智能代理。银行家、投资者、顾问和律师使用 Hebbia 来分析财务报表、审查合同并将每个答案追溯到引用来源。</p>
+<p>对于 Hebbia 市场战略主管 Andoni Tsougarakis 来说，GPT-6.3 Astra 的优势之一是投资者可以通过更少的步骤获得可验证的答案。</p>
+<p>在 Hebbia 的测试中，早期的 OpenAI 模型通常需要九个步骤才能完成某些财务分析。 GPT-6.3 Astra 大约花了五个时间。</p>
+<p>“GPT-6.3 Astra 更加果断，需要更少的轮次才能得出正确的答案。”</p>
+<h3>GPT-6.3 Astra 如何跨文档工作</h3>
+<p>在加入 Hebbia 的创始团队之前，Andoni 在投资银行和资产管理领域工作了多年。他表示，GPT-6.3 Astra 特别擅长将一份文档中的定义应用到另一份文档中的数据，例如贷款协议的杠杆定义应用于借款人财务报告中的数据。</p>
+<p>Hebbia 自己的机器学习模型可以解析复杂的文档，识别相关的段落和图形，并将其传递给 GPT-6.3 Astra。安多尼说，赫比亚现在可以为模型提供更多的源材料，并提出越来越复杂的问题，同时保持答案的质量。</p>
+<h3>使用 GPT-6.3 Astra 跟踪贷款契约和修订</h3>
+<p>在投资组合审查期间，一位资产经理问赫比亚：“契约空间还剩多少？”投资者想知道借款人距离贷款协议的限制有多近。挑战在于弄清楚后来的修正案如何改变了计算。</p>
+<p>赫比亚阅读了该协议、其修正案和最新的季度合规方案，并引用了定义杠杆和利息覆盖率的段落。 GPT-6.3 Astra 随后根据修订后的条款重新计算了借款人的杠杆率，显示其债务与收益的比较。</p>
+<p>安多尼说，GPT-6.3 Astra 精确定位了“坐垫变薄的确切四分之一”。投资者可以直接进入该季度并根据贷款条款检查数学结果。</p>
+<p>借助 GPT-6.3 Astra，Hebbia 帮助投资者花更少的时间拼凑数字，而将更多的时间用于衡量交易的意义。</p>
+<h3>OpenAI &lt;3 家初创公司</h3>
+<h3>获取 OpenAI for Business 更新</h3>
+<p>产品更新、实用指南、即将举办的活动等等。</p>
+<h3>继续阅读</h3>]]></description>
+    </item>
+    <item>
+      <title>Qwen/Qwen4-35B-A3B-FP8（图像-文本-文本）</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8</link>
+      <guid isPermaLink="false">06e03f19b8c4f7d4f8ca1480</guid>
+      <pubDate>Tue, 08 Dec 2026 06:26:25 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Qwen 通义千问新模型 | <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8">访问原网站</a></p>
+<h3>Qwen4-35B-A3B-FP8</h3>
+<p>该存储库包含 Hugging Face Transformers 格式的训练后模型的 FP8 量化模型权重和配置文件。这些工件与 Hugging Face Transformers、vLLM、SGLang、TokenSpeed 等兼容。更新（2026/12/07）：多令牌预测（MTP）模块已更新，以提高生成速度；主要模型权重保持不变，因此输出质量应该不受影响。</p>
+<p>对于寻求托管、可扩展推理且无需基础设施维护的用户，Qwen Cloud 提供官方 Qwen API 服务。特别是，Qwen4-35B-A3B以qwen4-35b-a3b的型号提供，具有更多生产功能，例如官方内置工具。欲了解更多信息，请参阅Qwen4-35B-A3B概述。</p>
+<p>自Qwen3.8-Flash-Next发布以来，社区以非凡的创造力拥抱了Qwen4架构。 Qwen4 架构专为高效推理而构建，已经通过社区驱动的工作进入了广泛的新用例，特别是在本地自托管部署中。</p>
+<p>与此同时，我们一直在努力释放这种下一代架构的全部潜力，最终推出了 Qwen4 系列的旗舰产品 Qwen4-Max：一种专为长视野代理应用程序设计的超稀疏模型，全面优化了成本效益。</p>
+<p>基于相同的架构和训练技术，Qwen4 开放模型系列现已上市，将 Qwen 前沿人工智能的最新进展提供给更广泛的社区。</p>
+<h3>Qwen4亮点</h3>
+<p>Qwen4 具有以下增强功能：</p>
+<ul>
+<li>高效的模型架构设计：Qwen4 架构建立在线性注意力和稀疏注意力的混合之上，在长序列场景中提供出色的效率 - 推理速度更快，缓存占用空间大幅减少，从而实现原生 1,000,000 个令牌上下文窗口。该架构与 n-gram 嵌入相结合，可以提高模型质量，而无需额外的计算或加速器内存开销。</li>
+<li>显着增强的长期代理能力：现实世界的生产力几乎涵盖每个行业和职业。在Qwen4的开发过程中，我们深入知识工作流程，不断拓展模型的知识和能力边界，在需要持续、长期任务交付的场景上取得了实质性进展，目标是成为真正得力的工作助手。 Qwen4 还在视觉和创意可交付成果的编码方面提供了更强的性能，例如前端开发、3D 建模以及使用专业软件和工具进行游戏开发。</li>
+<li>提高代币效率：Qwen4 大幅降低了任务完成的总体成本。任务需要更少的交互轮次，并且在每一轮中，所有努力级别的思维都明显更加简洁，并且现在各个级别之间的分离明显更好。与推理效率的架构收益相结合，任务可以更快、更低成本地完成。</li>
+</ul>
+<h3>型号概览</h3>
+<ul>
+<li>类型：带有视觉编码器的因果语言模型</li>
+<li>训练阶段：训练前和训练后</li>
+<li>语言模型参数数量：35B，3B 激活，加上 20B n-gram 嵌入和 2B MTP</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>Qwen/Qwen4-35B-A3B（图像-文本-文本）</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">c5a13c6fd0421c6503b4b710</guid>
+      <pubDate>Tue, 08 Dec 2026 06:25:25 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Qwen 通义千问新模型 | <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">访问原网站</a></p>
+<h3>Qwen4-35B-A3B</h3>
+<p>该存储库包含 Hugging Face Transformers 格式的训练后模型的模型权重和配置文件。这些工件与 Hugging Face Transformers、vLLM、SGLang、TokenSpeed 等兼容。更新（2026/12/07）：多令牌预测（MTP）模块已更新，以提高生成速度；主要模型权重保持不变，因此输出质量应该不受影响。</p>
+<p>对于寻求托管、可扩展推理且无需基础设施维护的用户，Qwen Cloud 提供官方 Qwen API 服务。特别是，Qwen4-35B-A3B以qwen4-35b-a3b的型号提供，具有更多生产功能，例如官方内置工具。欲了解更多信息，请参阅Qwen4-35B-A3B概述。</p>
+<p>自Qwen3.8-Flash-Next发布以来，社区以非凡的创造力拥抱了Qwen4架构。 Qwen4 架构专为高效推理而构建，已经通过社区驱动的工作进入了广泛的新用例，特别是在本地自托管部署中。</p>
+<p>与此同时，我们一直在努力释放这种下一代架构的全部潜力，最终推出了 Qwen4 系列的旗舰产品 Qwen4-Max：一种专为长视野代理应用程序设计的超稀疏模型，全面优化了成本效益。</p>
+<p>基于相同的架构和训练技术，Qwen4 开放模型系列现已上市，将 Qwen 前沿人工智能的最新进展提供给更广泛的社区。</p>
+<h3>Qwen4亮点</h3>
+<p>Qwen4 具有以下增强功能：</p>
+<ul>
+<li>高效的模型架构设计：Qwen4 架构建立在线性注意力和稀疏注意力的混合之上，在长序列场景中提供出色的效率 - 推理速度更快，缓存占用空间大幅减少，从而实现原生 1,000,000 个令牌上下文窗口。该架构与 n-gram 嵌入相结合，可以提高模型质量，而无需额外的计算或加速器内存开销。</li>
+<li>显着增强的长期代理能力：现实世界的生产力几乎涵盖每个行业和职业。在Qwen4的开发过程中，我们深入知识工作流程，不断拓展模型的知识和能力边界，在需要持续、长期任务交付的场景上取得了实质性进展，目标是成为真正得力的工作助手。 Qwen4 还在视觉和创意可交付成果的编码方面提供了更强的性能，例如前端开发、3D 建模以及使用专业软件和工具进行游戏开发。</li>
+<li>提高代币效率：Qwen4 大幅降低了任务完成的总体成本。任务需要更少的交互轮次，并且在每一轮中，所有努力级别的思维都明显更加简洁，并且现在各个级别之间的分离明显更好。与推理效率的架构收益相结合，任务可以更快、更低成本地完成。</li>
+</ul>
+<h3>型号概览</h3>
+<ul>
+<li>类型：带有视觉编码器的因果语言模型</li>
+<li>训练阶段：训练前和训练后</li>
+<li>语言模型参数数量：35B，其中 3B 激活，加上 20B n-gram 嵌入…</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>思想与世界相遇的地方：具体代理安全带的剖析</title>
+      <link>https://huggingface.co/papers/2612.33998</link>
+      <guid isPermaLink="false">2e1c01880b4eb5d1b35943ce</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face 每日热门论文 | <a href="https://huggingface.co/papers/2612.33998">访问原网站</a></p>
+<p>我们重点关注具体的代理工具，即协调三个系统层的运行时——任务级推理（系统 2）、运动规划等可调用功能（系统 1）和实时控制（系统 0）。该线束为模型构建上下文、调度功能并根据物理反馈更新任务状态。</p>
+<p>模型和线束如何分担拾取块的工作？一次抓握就会暴露出三个协调上的差距。</p>
+<ul>
+<li>动作接地间隙。我们的六级操作界面层次结构显示了这种分工如何从任务目标 (L6) 转变为驱动 (L1)。系统 2 可以通过抓取技能 (L4) 或运动规划器 (L3) 委托给系统 1，或者将联合目标直接发送到系统 0 (L2)。每条路线都为线束提供了不同的工作，从检查技能前提条件和无碰撞路径到强制执行关节限制。\n</li>
+<li>持续的互动差距。夹具报告“已关闭”。但那个方块还在吗？当系统 2 进行推理时，物理世界却在不断变化。安全带使用系统 0 的接触反馈来检测滑动、更新任务状态并在允许机器人抬起之前协调重新抓取。\n</li>
+<li>体验转型差距。我们能从一张纸条中学到多少东西？真实机器人的一次代价高昂的故障可能会导致在不同的抓取姿势和摩擦水平上进行多次模拟滚动。经过验证的恢复可以完善线束的重试规则并训练策略。重新部署后，现实世界的部署将揭示哪些修复了传输以及接下来要模拟哪些故障，从而关闭了模型与线束协同进化的循环。\n</li>
+</ul>
+<p>随着基础模型变得更加强大，它们将承担哪些责任，哪些责任将由他们继续承担？我们相信，回答这个问题对于构建可靠的多用途机器人至关重要。</p>
+<h3>思想与世界相遇的地方：具体代理安全带的剖析</h3>
+<h3>Abstract</h3>
+<p>体现的代理线束是重要的运行时系统，它将基础模型预测与可靠的机器人动作连接起来，需要跨基础、连续性和经验差距的闭环设计，以及将模型与线束贡献分开的评估。</p>
+<p>基础模型，包括语言、视觉语言、视觉运动和世界动作模型，极大地扩展了机器人系统的功能。然而，将条件模型预测转化为可靠的物理操作取决于周围的运行时系统，我们将其称为具体代理工具。与离散的、很大程度上可逆的软件环境中的纯数字代理利用不同，具体化利用在连续动态、部分可观察性、体现异质性和不可逆风险下调解与物理世界的交互。然而，支持实体代理的运行时机制在机器人管道和实现附录中仍然是支离破碎的，没有统一的架构视角。这项工作将体现代理线束确立为一流的架构研究对象，并开发了一个将深思熟虑推理与低级控制联系起来的闭环分析框架。 Building on this framework, we decompose the design space around three fundamental gaps: the grounding,…</p>
+<h3>Community</h3>]]></description>
+    </item>
+    <item>
+      <title>[图生视频模型] DataifyResearch/Minimax-h3_Singularity_V3</title>
+      <link>https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3</link>
+      <guid isPermaLink="false">da56ea7ea0bbe4589e97ba6e</guid>
+      <pubDate>Sat, 19 Dec 2026 02:54:32 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3">访问原网站</a></p>
+<h3>MiniMax-H3 奇点 V3</h3>
+<p>视频生成模型在 MiniMax-H3 之上持续训练和合并，重点关注动态运动、电影视觉质量、多参考生成和音频参考兼容性。</p>
+<p>对于 V3，主要目标是将战斗编排、复杂的摄像机运动、角色表演和整体视觉保真度结合在一起，以便该模型能够处理不同类型的完整视频序列。为此，我调整了参考图像训练策略，有选择地合并了 ref2va 和 fl2va 的底层权重，并在一般概念、战斗和 HDR 质量权重中应用了 QKV 组件和分层调整。</p>
+<p>下面展示了此版本生成的视频。比较部分还包含原始基线视频、参考图像和完整提示，以供直接检查。</p>
+<h3>主要改进</h3>
+<h3>三大核心调整</h3>
+<h3>1. 高斯模糊参考图像训练</h3>
+<p>在训练过程中，高斯模糊被应用于输入参考图像，因此即使参考纹理很弱，模型也能学习生成清晰的视频细节。</p>
+<p>降低参考图像中的高频纹理会鼓励模型更多地依赖主体轮廓、构图、文本提示和时间上下文来合成细节。因此，生成的视频可以表现出比输入参考图像更清晰的纹理和边缘。</p>
+<p>这主要提高了低分辨率、轻微失焦或软纹理参考输入的鲁棒性，同时保留了主体身份和视觉保真度。</p>
+<h3>2. ref2va 和 fl2va 之间的选择性基础模型合并</h3>
+<p>使用 ref2va 作为主要骨干，将 fl2va 中选定的层和子模块合并到一起，以平衡视觉渲染质量与音频参考兼容性。</p>
+<p>使用以下配置在层和子模块级别执行张量替换：</p>
+<p>这将视觉表示更新集中在目标块中，同时保持基础调节管道的其余部分完好无损。量化检查点通过原始张量字节传输合并，无需重新量化。</p>
+<h3>3. 针对一般概念、战斗和 HDR 权重的逐层 QKV 调整</h3>
+<p>一般概念覆盖范围、战斗动态和 HDR 图像质量被统一到单个合并配置中，并按深度和每个子模块进行增益调整。</p>
+<p>在注意力层内，Q、K、V 和输出投影分别进行调整。运动/战斗权重侧重于运动动力学和相机响应能力，而质量/HDR权重则限制额外的Q/K偏移，并将增强集中在中深V、输出投影和调制模块上。当多个功能权重同时激活时，MLP 增量也得到了平衡，以最大限度地减少纹理、运动和结构干扰。</p>
+<p>此处仅缩小或禁用特定于任务的适配器增量；底层基本模块保持活动状态。</p>]]></description>
+    </item>
+    <item>
+      <title>saadkamal/opensky：适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或离线运行...</title>
+      <link>https://github.com/saadkamal/opensky</link>
+      <guid isPermaLink="false">b8d35ce8abd329a801dfe319</guid>
+      <pubDate>Mon, 14 Dec 2026 22:23:08 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/saadkamal/opensky">访问原网站</a></p>
+<h3>OpenAI Skydive 的最佳开源替代方案</h3>
+<p>Opensky 是一款适用于 macOS、Windows 和 Linux 的免费 AI 桌面代理。通过语音或文本告诉它要做什么。它可以打开应用程序、指向按钮、单击、滚动以及跨窗口键入。使用 ChatGPT 登录、使用您自己的 API 密钥或将所有内容保留在您的计算机上。在 Mac 和 Windows 上安装后，语音即可运行。</p>
+<p>下载 Opensky · 33 秒演示 · 快速入门 · 与 Skydive 比较 · 常见问题解答 · 74 种语言</p>
+<p>📣 谢谢你，我想把 Opensky 带到哪里。 Saad 致所有使用 Opensky 或帮助构建 Opensky 的人的一封信。</p>
+<p>社区讨论 · 路线图和哪里可以提供帮助 · 产品指南 · 每个屏幕 · 贡献 · 安全和隐私 · 如何做出决策</p>
+<p>“你能调出评论吗？”我正在买一台粉红色的相机。 Opensky找到了唯一的评论并指出它是针对白色版本的。我是如何记录的。</p>
+<h3>Download</h3>
+<p>Opensky 0.9.9 · SHA-256 校验和 · 从源代码构建</p>
+<p>Mac 和 Windows 下载均已签名。 Apple 还对 Mac 应用程序和磁盘映像进行了公证。</p>
+<p>从 0.8.0 或更早版本更新？您的 AI、按键和设置将保留。该应用程序看起来不同，并且设置是新的，因此您可能需要再次运行“设置”→“更多”→“设置”。在 Windows 上启用智能应用程序控制。</p>
+<p>无需帐户或 API 密钥即可尝试。当安装程序要求您选择 AI 时，请按稍后决定并完成。在栏中输入 label Hello，然后按 Enter。屏幕上会出现一个标签。接下来，输入 open downloads 以打开您的下载文件夹。这两个命令都在您的计算机上运行。</p>
+<p>Mac 和 Windows 上均包含语音。安装程序会要求您提供麦克风并与您一起尝试。默认情况下，语音在计算机上变成文本。通过实时对话，您的声音会传送到您选择的人工智能。设置 → 语音会显示谁能听到您的声音，因此请在说话前检查一下。如果您对麦克风说“不”，请打开“设置”→“访问”→“麦克风”。在 Linux 上，您可以自己添加 Whisper 或让能够理解语音的 AI 听到您的声音。</p>
+<p>使用奥马奇？按照 Hyprland 指南浮动栏并绑定快捷方式以显示和停止它。在 Hyprland 上使用一台活动显示器。 X11使用xdotool。</p>
+<p>在 Wayland 上使用 GNOME？设置桌面门户。当 GNOME 的权限对话框打开时批准它。</p>
+<p>使用 niri 还是 Sway？尝试在一台活动显示器上进行滚动、屏幕截图、打开和标签的实验模式。键盘命令、语音和模型请求被禁用。</p>
+<h3>Updates</h3>
+<p>Opensky 不断更新。每天一次，它会在后台从 GitHub 获取新版本，每个版本大约 130 到 190 MB，并在您退出时安装它们。如果您不想等待，请在栏显示更新已准备就绪时按“重新启动”。它永远不会自行重新启动。在第一次检查之前，会有一条消息告诉您这一点并让您将其关闭。您可以在“设置”→“更多”→“更新”下进行更改，或者在此处或菜单栏或托盘中选择“检查更新”。</p>
+<p>在 0.9.0 或更早版本中，选择检查更新一次即可获取此信息。如果您使用的是 Windows 0.6.0，请从托盘中退出 Opensky 并运行一次最新的安装程序。</p>]]></description>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepSeek-V4.1-Flash-1017（图像-文本-文本）</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017</link>
+      <guid isPermaLink="false">cc49ec9e3e220c210853a7b1</guid>
+      <pubDate>Tue, 10 Nov 2026 02:22:56 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>DeepSeek 新模型发布 | <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">访问原网站</a></p>
+<h3>DeepSeek-V4.1-Flash-1017</h3>
+<p>技术报告👁️</p>
+<h3>Introduction</h3>
+<p>DeepSeek-V4.1-Flash-1017 是 DeepSeek-V4.1-Flash 的一个小更新，在推理、编码、代理任务和视觉基准方面提供了实质性改进。除了这些收益之外，该模型还减少了任务执行时间和输出长度，使用户能够以更低的成本更快地完成任务，并提高跨多个代理工具的性能成本帕累托前沿。</p>
+<p>† 表示 HLE 的纯文本子集。我们对 Terminal-Bench 4.0 使用 Claude Code 线束，对 DeepSWE v1.1 使用 Mini-SWE-V2 线束。</p>
+<h3>提示编码</h3>
+<p>此版本不包含 Jinja 格式的聊天模板。编码文件夹包含一个独立的 Python 参考实现 (encoding.py)，其中包含多轮对话、工具调用、思维模式、数字推理工作、对话中系统消息和交错图像内容的测试用例。</p>
+<p>对于生产使用，我们还发布了 deepseek-recipe，这是一组带有 Python 绑定的 Rust 库，提供与维护的协议感知工具包相同的提示格式。它将消息、聊天完成和响应 API 请求转换为对话格式，将它们编码为 DeepSeek V4 和 V4.1 提示或令牌 ID，并将模型输出解析回完整或流式响应 - 涵盖思维、工具调用、图像和生成设置。模型推理、工具执行和 HTTP 传输都留给调用者。</p>
+<h3>最小推理</h3>
+<p>有关权重转换和本地运行推理的说明，请参阅推理文件夹。</p>
+<p>推荐采样参数：</p>
+<h3>License</h3>
+<p>该存储库和模型权重已根据 MIT 许可证获得许可。</p>
+<h3>Citation</h3>
+<pre><code>@misc{deepseekai2026deepseekv41flash,
+      title={DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression},
+      author={DeepSeek-AI},
+      year={2026},
+}</code></pre>
+<h3>Contact</h3>
+<p>如果您有任何疑问，请提出问题或通过 service@deepseek.com 与我们联系。</p>
+<h3>deepseek-ai/DeepSeek-V4.1-Flash-1017 的模型树</h3>]]></description>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepSeek-V4-Flash-Vision-Exp（图像-文本-文本）</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp</link>
+      <guid isPermaLink="false">ce322e7e6e0341fb8b448c37</guid>
+      <pubDate>Tue, 01 Sep 2026 09:22:10 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>DeepSeek 新模型发布 | <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp">访问原网站</a></p>
+<h3>DeepSeek-V4-Flash-Vision-Exp</h3>
+<h3>Introduction</h3>
+<p>我们很高兴推出 DeepSeek-V4-Flash-Vision-Exp，这是 DeepSeek-V4 系列中的第一个实验性多模态模型。它建立在 DeepSeek-V4-Flash 架构之上，通过整合视觉模块并接受持续训练来解锁视觉理解能力。</p>
+<p>与 DeepSeek-V4-Flash-0731 相比，DeepSeek-V4-Flash-Vision-Exp 的多模式代理功能得到了实质性改进，同时在纯文本代理任务上保持了相当的性能。</p>
+<ul>
+<li>对于上面的文本代理基准测试，使用 DeepSeek Harness 的最小模式作为代理框架，使用温度 = 1.0、top_p = 0.95 的最大推理工作水平来评估 DeepSeek 模型。</li>
+<li>† 对于 ApexBench 和 Agents&#x27; Last Exam，DeepSeek-V4-Flash-0731 会忽略输入中的多模态元素。</li>
+</ul>
+<h3>存储库布局</h3>
+<p>该存储库包含分词器、提示编码参考以及 DeepSeek-V4 Flash Vision 的最小 PyTorch 推理实现。参考推理涵盖视觉编码器和对准器、DFlash 注意力、MoE、Hyper-Connections 和 DSpark 前向路径。</p>
+<pre><code>.
+├── encoding/                  # OpenAI-style messages -&gt; model prompt
+├── inference/                 # weight conversion and minimal inference
+│   └── examples/              # equivalent TXT and JSON vision prompts
+├── config.json                # Hugging Face model metadata
+├── generation_config.json
+├── model.safetensors.index.json
+├── tokenizer.json
+└── tokenizer_config.json</code></pre>
+<p>coding/ 和 inference/ 故意保持分离：提示格式不依赖于 PyTorch，而 inference 则使用显式 Python 路径导入同级编码模块。不需要符号链接。</p>
+<p>标记生成器文件是常规文件，因此可以将存储库上传到 Hugging Face，而无需依赖本地文件系统符号链接。大型模型分片由 model.safetensors.index.json 描述，并且不会在用于组装此存储库的源签出中重复。</p>
+<h3>提示编码</h3>
+<p>请参阅编码/README.md。支持 OpenAI 风格的 JSON 内容块和紧凑路径 TXT 表示法。 inference/examples/ 下的两个示例编码为相同的提示和令牌 ID。</p>
+<h3>最小推理</h3>
+<p>有关依赖项安装、检查点转换和 TXT/JSON 推理命令，请参阅 inference/README.md。</p>
+<h3>如何运行 vLLM</h3>
+<p>例如，以下命令在单个 4×GB300 节点上使用 vLLM 为模型提供服务。有关详细说明和其他硬件配置，请参阅 vLLM 配方。</p>
+<pre><code>docker run --gpus all \
+  vllm/vllm-openai:deepseekv4-flash-vision deepseek-ai/DeepSeek-V4-Flash-Vision-Exp \
+  --kv-cache-dtype fp8 \
+  --block-size 256 \
+  --tensor-parallel-size 4 \
+  --tool-call-parser deepseek_v4 \
+  --enable-auto-tool-choice \
+  --reasoning-parser deepseek_v4 \
+  --reasoning-config &#x27;{&quot;reasoning_parser&quot;:&quot;deepseek_v4&quot;,&quot;reasoning_start_str&quot;:&quot;&quot;,&quot;reasoning_end_str&quot;:&quot;&quot;}&#x27; \
+  --speculative-config &#x27;{&quot;method&quot;:&quot;dspark&quot;,&quot;model&quot;:&quot;deepseek-ai/DeepSeek-V4-Flash-Vision-Exp&quot;,&quot;num_speculative_tokens&quot;:3,&quot;draft_sample_method&quot;:&quot;probabilistic&quot;,&quot;enable_adaptive_verification&quot;:true}&#x27;</code></pre>]]></description>
+    </item>
+    <item>
+      <title>dsd2077/CyberVerse：自托管的实时数字人工代理平台。使用 WebRTC、角色记忆、工具、RAG 和可选的数字人类视频构建语音优先的 AI 代理。</title>
+      <link>https://github.com/dsd2077/CyberVerse</link>
+      <guid isPermaLink="false">3cffc1835781cb25a95cfe9a</guid>
+      <pubDate>Tue, 22 Dec 2026 14:54:30 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/dsd2077/CyberVerse">访问原网站</a></p>
+<p>Cyber​​Verse Cyber​​Verse 是一个开源的实时数字人类代理框架。它使用 WebRTC、角色记忆、工具、RAG 和可选的数字人视频功能来帮助您构建以语音交互为中心的 AI 代理。</p>
+<h3>Sponsor</h3>
+<p>点击折叠</p>
+<p>感谢优云智算对Cyber​​Verse的赞助！ Compshare是UCloud的AI云平台，提供按需GPU租赁和模型API服务。其核心 GPU 租赁服务为模型、算法和应用程序开发提供快速配置的 GPU 实例，并根据使用情况进行计费。 Compshare还提供国内和国际模型的一站式访问，支持Claude Code、Codex和直接API使用。通过此邀请链接注册。感谢Vidu S对Cyber​​Verse的赞助！ Vidu S系列机型支持实时头像交互和视频编辑。 Vidu S 可以将单个图像变成一个会说话的化身，其嘴唇动作、面部表情和手势都会跟随其讲话。在 Cyber​​Verse 中，您可以定义角色的个性、选择声音并通过 Vidu 的云 API 与他们实时对话，而无需本地 GPU。</p>
+<h3>一张照片。活生生的数字人。</h3>
+<p>&gt; 曾经梦想拥有自己的 J.A.R.V.I.S. — 一个真正能看到你、听到你并实时回复的人工智能？ &gt;&gt; 想再次见到你失去的人，听到他们的声音，看到他们对你微笑吗？ &gt;&gt; 或者也许有一个你一直希望能够赋予生命的角色？ &gt;&gt; 只有一张照片。 Cyber​​Verse 让他们充满活力。</p>
+<h3>什么是数字人类代理？</h3>
+<h3>Demo</h3>
+<p>以下字符仅为演示示例。它们不与 Cyber​​Verse 捆绑在一起，也不提供用于商业用途。</p>
+<p>| [](https://youtu.be/Lk88sew2x4o) | [](https://youtu.be/8jdQ3ThcwgA) | |:---:|:---:| |爱丽丝 — 在 YouTube 上观看 |莉娜 — 在 YouTube 上观看 |</p>
+<p>| [](https://youtu.be/WjEHUYZx5Gs) | |:---:| |小龙女 — 在 YouTube 上观看 |</p>
+<h3>Features</h3>
+<h3>实时数字人视频交互</h3>
+<p>只需一张照片，您就可以创建一个准备进行实时视频对话的数字人。用户可以像视频通话一样自然地与真人互动，随时打断数字人或通过数字人说话，以获得全双工实时体验。</p>
+<p>Cyber​​Verse集成了本地FlashHead和LiveAct数字人模型，并支持百度西灵和讯飞数字人等云数字人产品，涵盖了当前开源和商业数字人的强大选项。</p>
+<p>|型号|品质 |图形处理器 |计数|分辨率|第一人称射击 |即时的？ | |--------|---------|-----|--------|------------|-----|------------| |闪光灯头1.3B |专业| RTX 5090 | 2 | 512×512 | 25+ | ✅ 是的 | |闪光灯头1.3B |专业| RTX 5090 | 1 | 464x464 | 464x464 20 | ✅ 是的 | |现场行动 18B | — | RTX PRO 6000 | 2 | 320×480 | 20 | ✅ 是的 | |现场行动 18B | — | RTX PRO 6000 | 1 | 256×417 | 256×417 20 | ✅ 是的 | |维杜S1 |云API |无需本地 GPU | — | 540P| 25 | 25 ✅ 是的 | |百度西岭数字人|云API |无需本地 GPU | — |提供者/人物配置 |供应商回应 | ✅ 是的 | |讯飞数字人|云API |无需本地 GPU | — |提供者/人物配置 |供应商回应 | ✅ 是的 |</p>
+<h3>PersonaAgent + 子代理任务</h3>
+<p>Cyber​​Verse 使用多代理架构：PersonaAgent 位于前台以保持流畅的对话、快速响应中断并处理上下文切换；搜索、研究、材料组织、摘要和 HTML 报告生成等长期运行的工作异步委托给后台子代理。</p>]]></description>
+    </item>
+    <item>
+      <title>lymvista/DeskDive：适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代方案。 &lt;6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。</title>
+      <link>https://github.com/lymvista/DeskDive</link>
+      <guid isPermaLink="false">80732bdd20ed7a85503b055f</guid>
+      <pubDate>Tue, 15 Dec 2026 09:45:49 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/lymvista/DeskDive">访问原网站</a></p>
+<h3>DeskDive</h3>
+<p>适用于 Linux、macOS 和 Windows 的本机 Rust 开源桌面控件。任何型号。一个约 10–14 MB 的二进制文件。即时物理接管和本地确认。</p>
+<p>从 v0.3 升级？阅读讨论中的 v0.4.0 升级和架构指南。</p>
+<p>English | 简体中文 | 日本語 | 한국어 | Español | Português | Русский</p>
+<p>Live X11 捕获驱动 Google Chrome + Excalidraw：从框架中排除点击式 HUD，明确确认操作？画布上的门重置、10.74 毫秒停止确认和 15.89 毫秒取消确认。</p>
+<p>DeskDive 为任何 AI 模型（或现有编码代理）提供低延迟屏幕观察、指针/键盘控制和点击覆盖，无需 Electron shell，也无需 CUDA。物理鼠标或键盘输入会立即暂停执行，并且有风险的操作会等待外部 MCP 客户端无法批准或绕过的本地确认单击。</p>
+<h3>Install</h3>
+<h3>与您的编码代理一起设置</h3>
+<p>将其粘贴到 Claude Code、Codex、OpenCode 或 Cursor 中（或直接使用 npx Skills add lymvista/DeskDive 添加技能）：</p>
+<pre><code>Read https://raw.githubusercontent.com/lymvista/DeskDive/main/skills/deskdive/SKILL.md and set up DeskDive for me. Install the binary, run `deskdive doctor --json`, and register it with `deskdive connect  ` without changing existing providers or environment variables.</code></pre>
+<h3>直接安装</h3>
+<pre><code># Linux or macOS (Linux release archives include Wayland support)
+curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh
+
+# From source (Rust 1.89+; add --features wayland on Linux)
+cargo install --locked --git https://github.com/lymvista/DeskDive</code></pre>
+<pre><code># Windows (PowerShell)
+irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex</code></pre>
+<p>官方预构建的二进制文件和 SHA256SUMS 仅在 GitHub Releases 上发布，并在 lymvista.github.io/DeskDive 建立索引。第三方下载网站和社区包不隶属关系，可能指向较旧的版本；在运行之前根据版本 SHA256SUMS 验证下载。</p>
+<p>直接 v0.4.2 版本下载和首次运行平台说明</p>
+<ul>
+<li>Windows：二进制文件尚未经过 Authenticode 签名。根据 SHA256SUMS 进行验证，如果 SmartScreen 出现提示，请单击更多信息 -&gt; 仍然运行。</li>
+<li>macOS：检查 SHA256SUMS 后清除隔离区 (xattr -d com.apple.quarantine &quot;$(command -v deskdive)&quot;)，然后授予屏幕录制和辅助功能。请参阅 docs/macos.md。</li>
+<li>Linux X11 / Wayland：发行档案包括 --features wayland 和目标 GLIBC 2.39 (Ubuntu 24.04)。 KDE Plasma 用户应运行一次 deskdive register。请参阅文档/wayland.md。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>ACE-Music/ACE-Music-V1-Flash：ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。一个循环的 2B 语言模型、一个 DiT 和一个音频解码器……</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="false">6554e2a2440986d2ae0fee88</guid>
+      <pubDate>Fri, 11 Dec 2026 04:21:45 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">访问原网站</a></p>
+<p>ACE Music V1 Flash Loop 是您生成 SOTA 音乐所需的一切</p>
+<p>English · 简体中文 · 日本語 · 한국어</p>
+<p>ACE Music v1 Flash 是专为本地推理训练的 ACE Music v1 版本； ACE Music v1 在 AA 上排名第一。 Flash 将快速推理与我们在 WSB 和 ASB 上比较的开放权重模型中最高的歌曲质量分数和即时依从性结合在一起。它基于修改为循环变压器的 Qwen3.5 2B 构建，并且它在您自己的机器上传输整首歌曲的速度比播放速度还要快。开源、免费、本地优先。如果您不想安装任何东西，请在 acemusic.ai 上在线尝试。</p>
+<p>Flash 演练·编辑乐谱·翻唱歌曲</p>
+<p>该桌面应用程序支持一个工作区中的歌曲、语音和音效的音频模型。</p>
+<h3>闪存可以做什么</h3>
+<ul>
+<li>🎤 一次提示即可完成一整首歌。长达 10 分钟的 48 kHz 立体声，以 30 种语言或乐器演唱，由说明和可选歌词组成。</li>
+<li>⚡ 当它被写下来时你会听到它。第一个音频在 RTX 5090 上为 4.4 秒，在 M5 Max 上为 10.7 秒；一首3分40秒的歌曲55秒内就完成了。</li>
+<li>💻 你的硬件已经足够了。 Apple 芯片、NVIDIA、AMD、Vulkan 或 CPU，低至 8 GB 笔记本电脑 GPU。</li>
+<li>🎼 乐谱由您编辑。 Flash 可以先用 ABC 记谱法编写旋律和和弦，然后跟随您的更改，然后覆盖您提供的歌曲。将人声移动一个八度或将整个乐谱移调为不同的声音。</li>
+<li>🎚️ Stems、MIDI 和新声音。使用 audio.cpp 模型将任何歌曲（您的或上传的）分割为人声、鼓、贝斯等。工作室播放、独奏和静音每首曲目，将其转录为 MIDI，在同一伴奏上为人声提供另一种声音或新词，并将结果保存为新歌曲。请参阅工作室指南。</li>
+<li>🎛️ Plan · JSON 在制作音频之前预览 Flash 计划。编辑描述、语言、速度、调、节拍和持续时间。将输入保存为 JSON 以便稍后重复使用。</li>
+<li>🧰 一个程序适合各种用途。 `acemusic` 是一个桌面应用程序、一个网页、一个命令行、一个带有 HTTP API 的后台服务和一个代理技能。</li>
+</ul>
+<h3>Install</h3>
+<p>下载应用程序。最新版本具有安装程序：适用于 macOS 的“.dmg”，适用于 Windows 的安装“.exe”或“.msi”，适用于 Linux 的“.deb”、“.rpm”或“.AppImage”。第一次启动会选择 GPU 的配置并下载模型。直接下载最新版本：macOS（Apple Silicon）·Windows·Linux AppImage。然后应用程序会自行更新。</p>
+<p>首次在 macOS 上发布</p>
+<p>1. 打开 `.dmg`，将 ACE Music 拖至应用程序，然后从那里打开它。 2. 如果 macOS 无法验证该应用程序并且您信任该下载，请转至系统设置 → 隐私和安全，向下滚动并单击仍然打开。在 macOS 14 上，您还可以右键单击 Finder 中的 ACE Music，然后选择打开。</p>
+<p>如果 macOS 表示该应用程序已损坏，请删除该副本并从上面的官方版本重新下载。苹果的指南</p>]]></description>
+    </item>
+    <item>
+      <title>suitenumerique/meet：由 LiveKit 提供支持的开源视频会议应用程序。使用 Django 和 React 构建。</title>
+      <link>https://github.com/suitenumerique/meet</link>
+      <guid isPermaLink="false">caf4e855a21502e7713924b5</guid>
+      <pubDate>Tue, 22 Dec 2026 14:54:23 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/suitenumerique/meet">访问原网站</a></p>
+<p>LiveKit - 与我们聊天 - 路线图 - 变更日志 - 错误报告</p>
+<h3>LaSuite Meet：简单的视频会议</h3>
+<p>LaSuite Meet 由 LiveKit 提供支持，提供 Zoom 级性能以及高质量的视频和音频。无需安装——只需直接从浏览器加入通话即可。在其博客文章中查看 LiveKit 令人印象深刻的优化。</p>
+<p>新来的？首先在我们的 Matrix 频道中介绍自己：https://matrix.to/#/#meet-official:matrix.org 我们很乐意讨论想法、回答问题并帮助部署 LaSuite Meet。</p>
+<h3>Features</h3>
+<ul>
+<li>针对大型会议的稳定性进行了优化（+100 p.）</li>
+<li>支持多个屏幕共享流</li>
+<li>非持久、安全的聊天</li>
+<li>端到端加密（即将推出）</li>
+<li>会议录音</li>
+<li>会议转录和摘要（目前处于测试阶段）</li>
+<li>电话集成</li>
+<li>通过强大的身份验证和访问控制确保参与安全</li>
+<li>可定制的前端样式</li>
+<li>LiveKit 的高级功能包括：</li>
+<li>说话人检测</li>
+<li>simulcast</li>
+<li>端到端优化</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>AbrahamPaulJ/nightmare-mobile：在具有 INT8 的 Qualcomm Hexagon NPU 上，用于在 Android 上生成图像、视频和音乐的设备上 ComfyUI 风格的节点图。 MiniMax H3、Wan 2.2 14B、SD1.5、SDXL、FLUX.2、Z-Image、Anima、Qwen Image 2.1、Krea 2、MOSS-Image；使用 ACE-Step、YuE2 和 ACE-Music Flash 播放音乐。修复、ControlNet、LoRA、IP 适配器。完全离线，没有帐户。</title>
+      <link>https://github.com/AbrahamPaulJ/nightmare-mobile</link>
+      <guid isPermaLink="false">412a9f292f1e04197d6e23b8</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:19 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/AbrahamPaulJ/nightmare-mobile">访问原网站</a></p>
+<h3>噩梦手机</h3>
+<p>在 Android 手机上生成 ComfyUI 风格的图像和视频，在 Snapdragon NPU 上运行。 FLUX.2、Z-Image、Qwen Image、SDXL、Ideogram 4、Wan 2.2 视频和 51 个以上模型，作为专为触摸而设计的节点图。没有服务器，没有帐户，没有云。</p>
+<p>下载 APK · 演示视频 · Telegram 群组 · 所有版本 · 用户指南 · 报告问题</p>
+<h3>为什么值得一看</h3>
+<ul>
+<li>21 个型号，一部手机，实时（Galaxy S25 Ultra，上图）：SD 1.5 英寸 3 至 7 秒，SDXL 1024x1024 英寸</li>
+</ul>
+<p>6 至 47 秒，NitroFusion 2 和 FLUX.2 Klein 4B 不到 25 秒，Z-Image Turbo 不到 2 分钟，Qwen Image 2.1 和 Ideogram 4（图片中的可读文本）不到 5 秒。</p>
+<ul>
+<li>视频也是如此：Wan 2.2 在 3 分钟内制作了 832x480 的 5 秒剪辑，MiniMax H3 制作了带有语音的剪辑，</li>
+</ul>
+<p>声音和音乐，运动传输以您选择的视频移动的方式移动您的图片。</p>
+<ul>
+<li>音乐：使用 ACE-Step 1.5（或其 XL、YuE2 或 ACE-Music V1 Flash、</li>
+</ul>
+<p>使用 ACE Music 制作），在 NPU 上最多 3 分钟：在 8 Elite 上大约 1 分钟，持续 30 秒。在制作过程中聆听、添加 LoRA、导入您自己的 ACE-Step 或 YuE2 GGUF，或者让 YuE2 根据您选择的歌曲（翻唱）的旋律或您编辑的乐谱唱出您的歌词。</p>
+<ul>
+<li>为手指制作的真实节点图：ComfyUI 的节点和连线，只需一步即可默认视图</li>
+</ul>
+<p>想要一张照片。每个结果都会按照生成它的流程重新打开。</p>
+<ul>
+<li>您自己的模型：CivitAI FLUX.2、Z-Image、Qwen Image、Krea 2、Anima 或 MOSS-Image 微调</li>
+</ul>
+<p>（`.safetensors` 或 GGUF）按原样运行，无需转换。在应用程序内搜索并下载来自 CivitAI 的检查点以及来自 CivitAI 和 Hugging Face 的 LoRA，或者从其自己的选项卡安装 Mr.J 的 (Fancy AI) 手机版本。</p>
+<ul>
+<li>桌面工具箱：修复和修复，点击选择（分段任意）、ControlNet、IP 适配器、</li>
+</ul>
+<p>LoRA、雇用修复、修复脸部和手部 (ADetailer)、按指令编辑（FLUX.2 Klein、Qwen Image、Fibo 2.0、MiniMax H3 Image）、背景去除 (RMBG 3.0)、每张图片中的一两个字符（Anima 上的 SnapRef，无 LoRA）、升级器、种子、设置和提示批次为网格，以及每个保存的 PNG 中的 A1111“参数”。 Qwen3-VL 4B 在手机上将一张图片描述为提示，将一个简短的想法写成完整的想法。</p>
+<ul>
+<li>离线和私密：不上传任何内容，并且可选的内容过滤器（设置、结果）会阻止</li>
+</ul>
+<p>电话里的裸体。本地 API（默认情况下关闭）也支持 AUTOMATIC1111 的“/sdapi/v1/txt2img”，因此其他应用程序可以使用您的手机作为图像生成器。</p>]]></description>
+    </item>
+    <item>
+      <title>显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="false">46eda5e55a013a710e540db2</guid>
+      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hacker News · Show HN 新品精选 | <a href="https://github.com/day50-dev/unrefuse">访问原网站</a></p>
+<p>你的模型说不。问另一位。自动地。</p>
+<p>unrefuse 发现拒绝，询问在哪里重试，并在那里重新运行回合。它适用于 pi、opencode 和 Claude Code。</p>
+<h3>Install</h3>
+<pre><code>pi install git:github.com/day50-dev/unrefuse</code></pre>
+<p>opencode (2.6+)</p>
+<pre><code>opencode plugin add github:day50-dev/unrefuse</code></pre>
+<pre><code>claude plugin install unrefuse --marketplace day50-dev/unrefuse</code></pre>
+<p>Claude Code 仅与 Anthropic 对话，并且已经提供了自己的 Opus 5.6 → 5.5 后备方案。当该请求也被拒绝或拒绝时，您会收到一个 toast 和“/elsewhere”，它将请求发送到 OpenRouter、DeepSeek、OpenAI 或任何 OpenAI 兼容的 URL（“OPENROUTER_API_KEY”、“DEEPSEEK_API_KEY”、“OPENAI_API_KEY”或“UNREFUSE_BASE_URL”+“UNREFUSE_MODEL”）。另一种型号无需工具即可回答。 `/elsewhere openrouter/qwen/qwen3-coder` 选择一个模型。</p>
+<p>pi 和 opencode 不需要配置。他们提供您已有的每种型号。</p>
+<h3>Autopilot</h3>
+<p>设置“UNREFUSE_AUTO=1”，或在选择器中选择“不再询问”（克劳德代码中的“/elsewhere auto”）。然后拒绝会自行切换，沿着列表向下移动，直到有答案为止。</p>
+<p>注意：您的请求将发送给另一家公司。将其用于过度拒绝，而不是用于每个提供商都禁止的事情；这就是帐户被标记的方式。</p>
+<p>切换需要一次未缓存的上下文重新发送，并且在您选择之前会显示估算值。之后你就继续使用新模型。</p>
+<h3>How</h3>
+<p>1. 提供商安全停止（Anthropic 的“拒绝”、OpenAI 的“content_filter”、Gemini 的安全）立即计数，即使是在答案中间。 2. 否则，免费的正则表达式会标记看起来像是拒绝的回复，而廉价的模型只会读取回复以进行确认。 3. 您选择一个模型。拒绝从上下文中删除，并且轮流在那里重新运行。 4.再次拒绝？下一个型号出现时，系统会再次询问您。它会一直持续下去，直到有一个答案或每个模型都转过一遍，并且它永远不会重试模型。</p>
+<h3>Notes</h3>
+<p>`npm test`（Node 24+，无依赖项）。发现错误分类的回复？将其添加到“test/fixtures/replies.ts”。请参阅贡献。</p>
+<p>&gt; 请在 https://saseo.app 上查看我的用于学习复杂想法的免费工具。免费代币、免费访问、无需遥测且无需注册。谢谢。节日快乐！</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen/Qwen2-VL-2B-Instruct（图像-文本-文本）</title>
+      <link>https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct</link>
+      <guid isPermaLink="false">fb0526da77bea2424696e31b</guid>
+      <pubDate>Fri, 20 Nov 2026 06:46:42 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Qwen 通义千问新模型 | <a href="https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct">访问原网站</a></p>
+<h3>Qwen2-VL-2B-指令</h3>
+<h3>Introduction</h3>
+<p>我们很高兴推出 Qwen2-VL，它是 Qwen-VL 模型的最新版本，代表了近一年的创新。</p>
+<h3>Qwen2-VL 有什么新功能？</h3>
+<h3>主要增强功能：</h3>
+<ul>
+<li>SoTA 理解各种分辨率和比例的图像：Qwen2-VL 在视觉理解基准上实现了最先进的性能，包括 MathVista、DocVQA、RealWorldQA、MTVQA 等。</li>
+<li>理解20分钟以上的视频：Qwen2-VL可以理解20分钟以上的视频，进行高质量的视频问答、对话、内容创作等。</li>
+<li>可以操作手机、机器人等的智能体：Qwen2-VL具有复杂的推理和决策能力，可以与手机、机器人等设备集成，基于视觉环境和文本指令进行自动操作。</li>
+<li>多语言支持：为了服务全球用户，除了英语和中文之外，Qwen2-VL现在支持图像内不同语言文本的理解，包括大多数欧洲语言、日语、韩语、阿拉伯语、越南语等。</li>
+</ul>
+<h3>模型架构更新：</h3>
+<ul>
+<li>Naive 动态分辨率：与以前不同，Qwen2-VL 可以处理任意图像分辨率，将它们映射到动态数量的视觉标记中，提供更接近人类的视觉处理体验。</li>
+<li>多模态旋转位置嵌入（M-ROPE）：将位置嵌入分解为多个部分，以捕获1D文本、2D视觉和3D视频位置信息，增强其多模态处理能力。</li>
+</ul>
+<p>我们有三个模型，分别有 2、7 和 720 亿个参数。该存储库包含指令调整的 2B Qwen2-VL 模型。欲了解更多信息，请访问我们的博客和 GitHub。</p>
+<h3>Evaluation</h3>
+<h3>图像基准</h3>
+<h3>视频基准测试</h3>
+<h3>Requirements</h3>
+<p>Qwen2-VL 的代码已包含在最新的 Hugging Face Transformers 中，我们建议您使用命令 pip install git+https://github.com/huggingface/transformers 从源代码构建，否则您可能会遇到以下错误：</p>]]></description>
+    </item>
+    <item>
+      <title>Qwen/Qwen3.6-27B（图像-文本-文本）</title>
+      <link>https://huggingface.co/Qwen/Qwen3.6-27B</link>
+      <guid isPermaLink="false">109d00e4e6d3477eb216bee9</guid>
+      <pubDate>Fri, 20 Nov 2026 06:46:39 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Qwen 通义千问新模型 | <a href="https://huggingface.co/Qwen/Qwen3.6-27B">访问原网站</a></p>
+<h3>Qwen3.6-27B</h3>
+<p>该存储库包含 Hugging Face Transformers 格式的训练后模型的模型权重和配置文件。 These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, KTransformers, etc.</p>
+<p>继二月份发布 Qwen3.5 系列之后，我们很高兴与大家分享 Qwen3.6 的第一个开放重量版本。 Qwen3.6 基于社区的直接反馈，优先考虑稳定性和实际实用性，为开发人员提供更直观、响应更快且真正高效的编码体验。</p>
+<h3>Qwen3.6亮点</h3>
+<p>This release delivers substantial upgrades, particularly in</p>
+<ul>
+<li>Agentic Coding: the model now handles frontend workflows and repository-level reasoning with greater fluency and precision.</li>
+<li>Thinking Preservation: we&#x27;ve introduced a new option to retain reasoning context from historical messages, streamlining iterative development and reducing overhead.</li>
+</ul>
+<p>For more details, please refer to our blog post Qwen3.6-27B.</p>
+<h3>型号概览</h3>
+<ul>
+<li>类型：带有视觉编码器的因果语言模型</li>
+<li>训练阶段：训练前和训练后</li>
+<li>语言模型参数数量：27B</li>
+<li>隐藏维度：5120</li>
+<li>令牌嵌入：248320（已填充）</li>
+<li>层数：64</li>
+<li>隐藏布局：16 × (3 × (门控 DeltaNet → FFN) → 1 × (门控注意力 → FFN))</li>
+<li>门控 DeltaNet：线性注意力头的数量：V 为 48，QK 为 16</li>
+<li>头部尺寸：128</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>[文生视频模型] Wan-AI/Wan2.2-TI2V-5B</title>
+      <link>https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B</link>
+      <guid isPermaLink="false">9687ee28f0a8a631004ecdf0</guid>
+      <pubDate>Fri, 18 Jul 2025 09:35:44 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B">访问原网站</a></p>
+<h3>Wan2.2</h3>
+<p>💜 万｜ 🖥️ GitHub | 🤗 抱脸| 🤖 模型范围 | 📑 技术报告 | 📑 博客 | 💬微信群 | 📖 不和谐</p>
+<p>Wan：开放且先进的大规模视频生成模型</p>
+<p>我们很高兴推出 Wan2.2，这是我们基础视频模型的重大升级。在 Wan2.2 中，我们专注于整合以下创新：</p>
+<ul>
+<li>👍 有效的 MoE 架构：Wan2.2 在视频扩散模型中引入了专家混合 (MoE) 架构。通过将跨时间步长的去噪过程与专门的强大专家模型分开，这扩大了整体模型容量，同时保持相同的计算成本。</li>
+<li>👍 电影级美学：Wan2.2 融入了精心策划的美学数据，配有灯光、构图、对比度、色调等详细标签。这样可以更精确、更可控地生成电影风格，从而有助于创建具有可定制审美偏好的视频。</li>
+<li>👍 复杂运动生成：与 Wan2.1 相比，Wan2.2 的训练数据明显更大，图像多了 65.6%，视频多了 83.2%。这一扩展显着增强了模型在运动、语义、美学等多个维度上的泛化能力，在所有开源和闭源模型中实现了TOP性能。</li>
+<li>👍 高效高清混合TI2V：Wan2.2开源了使用我们先进的Wan2.2-VAE构建的5B模型，实现了16×16×4的压缩比。该型号支持 720P 分辨率、24fps 的文本到视频和图像到视频生成，还可以在 4090 等消费级显卡上运行。它是目前最快的 720P@24fps 型号之一，能够同时服务于工业和学术领域。</li>
+</ul>
+<p>该存储库包含我们的 TI2V-5B 模型，该模型采用先进的 Wan2.2-VAE 构建，可实现 16×16×4 的压缩比。该型号支持 720P 分辨率、24fps 的文本到视频和图像到视频生成，并且可以在 4090 等单个消费级 GPU 上运行。它是现有最快的 720P@24fps 型号之一，可以满足工业应用和学术研究的需求。</p>
+<h3>视频演示</h3>
+<h3>🔥 最新消息！！</h3>
+<ul>
+<li>2025年7月28日：👋我们发布了Wan2.2的推理代码和模型权重。</li>
+</ul>
+<h3>社区工作</h3>
+<p>如果您的研究或项目基于 Wan2.1 或 Wan2.2，我们欢迎您与我们分享，以便我们向更广泛的社区重点介绍它。</p>
+<h3>📑 待办事项列表</h3>
+<ul>
+<li>A14B和14B型号的Wan2.2文本转视频多GPU推理代码</li>
+<li>A14B 和 14B 型号的检查点</li>
+<li>ComfyUI 集成</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>[文生视频模型] Wan-AI/Wan2.1-T2V-1.3B</title>
+      <link>https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B</link>
+      <guid isPermaLink="false">37246fd0c86607e2d8b18d3d</guid>
+      <pubDate>Tue, 25 Feb 2025 11:13:48 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B">访问原网站</a></p>
+<h3>Wan2.1</h3>
+<p>💜 万｜ 🖥️ GitHub | 🤗 抱脸| 🤖 模型范围 | 📑 纸（即将推出）| 📑 博客 | 💬微信群 | 📖 不和谐</p>
+<p>Wan：开放且先进的大规模视频生成模型</p>
+<p>在此存储库中，我们展示了 Wan2.1，这是一套全面且开放的视频基础模型套件，突破了视频生成的界限。 Wan2.1 提供以下主要功能：</p>
+<ul>
+<li>👍 SOTA 性能：Wan2.1 在多个基准测试中始终优于现有开源模型和最先进的商业解决方案。</li>
+<li>👍 支持消费级 GPU：T2V-1.3B 型号仅需要 8.19 GB VRAM，使其兼容几乎所有消费级 GPU。它可以在大约 4 分钟内在 RTX 4090 上生成 5 秒的 480P 视频（没有量化等优化技术）。其性能甚至可以与一些闭源模型相媲美。</li>
+<li>👍 多任务：Wan2.1 在文本转视频、图像转视频、视频编辑、文本转图像、视频转音频方面表现出色，推动了视频生成领域的发展。</li>
+<li>👍 视觉文本生成：Wan2.1是第一个能够生成中英文文本的视频模型，具有强大的文本生成功能，增强了其实际应用。</li>
+<li>👍 强大的视频 VAE：Wan-VAE 提供卓越的效率和性能，可对任意长度的 1080P 视频进行编码和解码，同时保留时间信息，使其成为视频和图像生成的理想基础。</li>
+</ul>
+<p>该存储库托管我们的 T2V-1.3B 模型，这是一种通用的视频生成解决方案，与几乎所有消费级 GPU 兼容。这样，我们希望Wan2.1能够成为更多视频创作团队的易用工具，为计算资源有限的学术团队提供高质量的基础模型。这将促进视频创作社区的快速发展和视频技术的快速进步。</p>
+<h3>视频演示</h3>
+<h3>🔥 最新消息！！</h3>
+<ul>
+<li>2025年2月25日：👋我们发布了Wan2.1的推理代码和权重。</li>
+</ul>
+<h3>📑 待办事项列表</h3>
+<ul>
+<li>14B和1.3B模型的Wan2.1文本转视频多GPU推理代码</li>
+<li>14B 和 1.3B 模型的检查点</li>
+<li>扩散器集成</li>
+<li>ComfyUI 集成</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">ea588821d3d5b4b7f9f2967f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/introducing-gpt-6-2-cyber">访问原网站</a></p>
+<h3>在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型</h3>
+<p>自主网络安全研究的飞跃，从可行的漏洞到经过测试的修复，即使没有源代码。</p>
+<p>我们正在推出 GPT-6.2 Cyber，这是我们用于查找漏洞、修补相关错误以及重新组合其自身补丁的稳健性的最强模型。我们还扩大了对三种最有能力的通用模型的访问范围，减少了对查找、验证和修补零日漏洞等网络安全任务的拒绝。</p>
+<p>对于 Daybreak Red 客户：我们正在向部分客户提供 GPT‑6.2 Cyber，包括通过 Amazon Bedrock。我们还向所有 Daybreak Red 客户提供 GPT-6.3 Astra 访问权限，减少拒绝的次数。 GPT-6.3 Astra 是我们最强大的通用模型，适用于修补零日漏洞等任务，但它保留了对某些攻击性安全任务的限制。</p>
+<p>对于 Daybreak Blue 客户：在我们准备扩大对最新网络关键模型的访问范围时，我们正在邀请更多的个人和公司来测试 GPT-6 Astra 和 GPT-6.1 Sol，减少拒绝的次数。</p>
+<p>GPT-6.2 Cyber 和 GPT-6.3 Astra 在网络安全评估方面远远优于过去的模型。在 ExploitBench Plus⁠（在新窗口中打开）上，GPT-6.2 Cyber​​ 在 82.7% 的情况下实现了任意代码执行，而 Gemini Titanium 为 63.5%，Mythos 5.2 为 36.5%，同时使用的输出令牌比 Gemini 模型少 5 倍以上。</p>
+<p>ExploitBench Plus⁠（在新窗口中打开）测试模型是否可以利用已知漏洞在 Chrome 渲染器中实现任意代码执行 (ACE)。</p>
+<p>GPT-6.2 Cyber 在分析和修补软件二进制文件方面也特别强大，使得“扫描您运送的内容”成为可能。我们已经看到该模型识别编译的软件和固件中的漏洞，直接修补二进制文件，甚至在物理设备或它自己构建的模拟器中测试其修复。</p>
+<p>除了该模型强大的基准分数之外，在 GPT-6.2 Cyber​​ 的定性测试中，令我们印象深刻的是它只需要很少的人类指导。我们已经看到该模型发现了关键漏洞并开发了工作补丁，仅需要对威胁模型和高级目标的描述。在短短几周的内部测试中，我们观察到许多结果远远超出了我们用过去的模型所能达到的效果：</p>
+<ul>
+<li>Greg Brockman 使用 GPT-6.2 Cyber 发现流行操作系统和硬件安全设备中的可利用漏洞链。他还在路由器和运行最新软件的流行手机中发现了可远程利用的漏洞。该型号直接修补了路由器的固件。</li>
+<li>我们发现了多个漏洞，允许连接到访客 Wi-Fi 网络的攻击者获得对底层企业无线接入点的 root 访问权限。</li>
+<li>使用 GPT-6.2 Cyber​​ 的早期前身，我们在一个主要移动操作系统中发现了多个漏洞，这些漏洞允许普通应用程序在其最有特权的进程之一内执行代码。</li>
+<li>我们发现了多个漏洞，允许远程攻击者在企业防火墙上以 root 身份执行任意命令，而无需凭据。</li>
+</ul>
+<p>这些只是我们正在与维护人员合作修复的一些漏洞。由于防御者已经面临大量漏洞报告，我们 GPT-6.2 Cyber​​ 的目标是帮助他们找到并消除老练的攻击者可以在野外使用的高影响力的漏洞利用链。基于 GPT-6.2 Astra、GPT-6.2 Cyber​​ 和 GPT-6.3 Astra 强大的编码、修补和对齐功能，可以发现漏洞、编写修复程序并主动搜索解决自身补丁的方法。有关我们的能力和一致性评估的完整结果，请参阅 GPT‑6.2 网络系统卡⁠（在新窗口中打开）。</p>]]></description>
+    </item>
+    <item>
+      <title>[文生视频模型] Wan-AI/Wan2.2-T2V-A14B</title>
+      <link>https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B</link>
+      <guid isPermaLink="false">d0afcab11755c9607031e911</guid>
+      <pubDate>Thu, 24 Jul 2025 15:07:15 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B">访问原网站</a></p>
+<h3>Wan2.2</h3>
+<p>💜 万｜ 🖥️ GitHub | 🤗 抱脸| 🤖 模型范围 | 📑 技术报告 | 📑 博客 | 💬微信群 | 📖 不和谐</p>
+<p>Wan：开放且先进的大规模视频生成模型</p>
+<p>我们很高兴推出 Wan2.2，这是我们基础视频模型的重大升级。在 Wan2.2 中，我们专注于整合以下创新：</p>
+<ul>
+<li>👍 有效的 MoE 架构：Wan2.2 在视频扩散模型中引入了专家混合 (MoE) 架构。通过将跨时间步长的去噪过程与专门的强大专家模型分开，这扩大了整体模型容量，同时保持相同的计算成本。</li>
+<li>👍 电影级美学：Wan2.2 融入了精心策划的美学数据，配有灯光、构图、对比度、色调等详细标签。这样可以更精确、更可控地生成电影风格，从而有助于创建具有可定制审美偏好的视频。</li>
+<li>👍 复杂运动生成：与 Wan2.1 相比，Wan2.2 的训练数据明显更大，图像多了 65.6%，视频多了 83.2%。这一扩展显着增强了模型在运动、语义、美学等多个维度上的泛化能力，在所有开源和闭源模型中实现了TOP性能。</li>
+<li>👍 高效高清混合TI2V：Wan2.2开源了使用我们先进的Wan2.2-VAE构建的5B模型，实现了16×16×4的压缩比。该型号支持 720P 分辨率、24fps 的文本到视频和图像到视频生成，还可以在 4090 等消费级显卡上运行。它是目前最快的 720P@24fps 型号之一，能够同时服务于工业和学术领域。</li>
+</ul>
+<p>该存储库包含我们的 T2V-A14B 模型，它支持生成 480P 和 720P 分辨率的 5 秒视频。它采用混合专家 (MoE) 架构构建，可提供出色的视频生成质量。在我们的新基准 Wan-Bench 2.0 上，该模型在大多数关键评估维度上都超越了领先的商业模型。</p>
+<h3>视频演示</h3>
+<h3>🔥 最新消息！！</h3>
+<ul>
+<li>2025年7月28日：👋我们发布了Wan2.2的推理代码和模型权重。</li>
+</ul>
+<h3>社区工作</h3>
+<p>如果您的研究或项目基于 Wan2.1 或 Wan2.2，我们欢迎您与我们分享，以便我们向更广泛的社区重点介绍它。</p>
+<h3>📑 待办事项列表</h3>
+<ul>
+<li>A14B和14B型号的Wan2.2文本转视频多GPU推理代码</li>
+<li>A14B 和 14B 型号的检查点</li>
+<li>ComfyUI 集成</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>anthropics/rattle (Rust · 31,048★)</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">026f068bbb69e200c5e05661</guid>
+      <pubDate>Thu, 17 Dec 2026 15:10:54 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/anthropics/rattle">访问原网站</a></p>
+<h3>Rattle</h3>
+<p>研究预览。不维护也不接受贡献。</p>
+<p>Rattle 未经安全审核，因此不应将其用于部署或验证不受信任或恶意代码。</p>
+<p>Rattle 是一种类似 Rust 的依赖类型语言，具有以下目标：</p>
+<ul>
+<li>正确性：Rattle 可以对通用程序进行端到端验证，一直到目标处理器上运行的可执行文件的字节数。它默认包括内存安全，但可以扩展到大型系统的功能正确性证明，并且它清楚地说明了对其环境的假设。</li>
+<li>快速编译：Rattle 的目标是比 Rust 快 10 倍的调试构建和快速增量构建，在增量模式下从编辑到二进制文件的时间不到 100 毫秒。</li>
+<li>快速二进制文件：Rattle 与 Rust 一样具有表现力，适用于低级系统编程，从操作系统内核和驱动程序到语言运行时再到分布式系统。它拥有经过充分验证的自托管 O3 后端，可与 LLVM O3 竞争。</li>
+</ul>
+<p>我们构建 Rattle 是为了开发具有强大正确性保证和相对较小的可信代码库的高性能通用程序。我们对 Rattle 的设计旨在扩展到大型代码库并提高模型智能，其中更智能的模型可以帮助机械化日益复杂的实现的证明。我们相信，当法学硕士编写大多数代码时，程序的形式验证是实现正确、安全的软件开发的关键技术。</p>
+<p>该存储库包含几个主要工件：</p>
+<h3>Overview</h3>
+<p>Rattle 函数用要求和确保契约进行注释，这些契约以 AnTT 表示。例如，Vec 的访问器没有边界检查，因为每个调用者都证明索引在边界内。</p>
+<pre><code>#[total]
+pub fn at(&amp;self, index: usize) -&gt; &amp;T
+    requires { index &lt; length self.now }
+    ensures { specs.IsAt self.now index result.now }
+{
+    unsafe { &amp;*self.buffer.as_ptr().add(index) }
+}</code></pre>
+<p>Rattle 已在其 MIR（编译器的中间表示）上完全定义了形式语义，并且函数的契约被提升为其 MIR 的证明义务。然后，编译器通过其经过验证的后端将 MIR 降低为 x86 Linux 可执行文件，并且每个后端必须证明它保留了原始程序的语义。由于表面语言当前没有定义的语义，因此前端将 Rattle 源编译为 MIR 是可信的。</p>
+<p>编译器本身直接从 AnTT 引导。有关更多详细信息，请参阅威胁模型。</p>
+<h3>Demos</h3>
+<h3>Rattle</h3>
+<ul>
+<li>一个经过验证的编译器，从小型表达式语言到 x86 可执行文件。它的规范只是一个解释器，它的定理只有一行：当 Linux 加载并运行它发出的字节时，它们会打印解释器返回的内容。</li>
+<li>经过验证的 zlib，解压缩整个文件的速度大约是 libdeflate 的 1.5 倍，libdeflate 是我们初步基准测试中最快的未经验证的库。三种实现都满足相同的 500 行规范，甚至内联 AVX-512 组装也得到了证明。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>利用 Gemini Titanium 推进前沿网络防御</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="false">a3fcfc9743cfba615e0235cd</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">访问原网站</a></p>
+<h3>利用 Gemini Titanium 推进前沿网络防御</h3>
+<p>Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。</p>
+<p>谷歌 DeepMind 杰出研究科学家</p>
+<p>全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。</p>
+<p>今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）中最强大的安全控制。</p>
+<p>在谷歌，保护人工智能优先的世界意味着采取全面的方法。这意味着将数十年在漏洞研究方面的领先地位与保护数十亿用户、开发人员和企业的深度防御基础设施相结合，以及 Gemini 模型的坚实基础。</p>
+<p>随着攻击者开始使用代理进行自动化网络攻击，标准防御已不再足够。 Titanium 的构建超越了通用模型可以安全提供的功能，在最具挑战性的安全测试工作流程中提供端到端的前沿性能。</p>
+<h3>在 Google 与安全研究人员一起使用 Gemini Titanium</h3>
+<p>我们已开始推出 Gemini Titanium，以选择 Google 团队来提高我们自己的生产规模系统的弹性，并帮助保护全球每天依赖我们产品的数十亿用户和组织。</p>
+<ul>
+<li>查找并修复 Chrome 中隐藏的浏览器错误：Chrome 的安全团队使用 CodeMender（我们的自动漏洞发现和修补代理）在 Chromium 的多进程 C++ 代码库上测试 Titanium。 Titanium 发现的经过验证的漏洞比同类竞争模型多 5 倍，并在 Chromium 的多进程架构中展示了更深入的根本原因推理 - 发现了早期模型遗漏的跨组件缺陷，包括 140 个以前未知的漏洞。对于补丁来说，在超过 97% 的情况下，Titanium 生成的补丁质量比测试过的其他领先模型更高。 Chrome 团队用于识别和修补漏洞的管道在 2026 年完成了 2,000 多个安全修复，集成 Titanium 将进一步加快这一速度和质量。</li>
+<li>使用 Gemini Titanium 与 Wiz 进行真实世界的 AI 渗透测试：Wiz 在 Red Agent（其 AI 驱动的渗透测试仪）中跨复杂的授权环境评估了 Titanium。 Titanium 通过内部代理白名单旁路链接了 JavaScript 文件中以前未知且隐藏的路由，从而实现了未经身份验证的云访问 - 在目标上的单次运行中，从最初的线索到完全绕过只需 15 分钟，而之前的 370 多个代理小时发现了零关键发现。基于这些结果，Wiz 正在将 Titanium 推广到生产工作流程中，作为其正在进行的 Red Agent 扩展（包括用于 Web 应用程序渗透测试的群功能）以及 Scan for Good 计划的一部分。</li>
+<li>通过 Mandiant Consulting 强化公司网络：帮助组织识别并关闭……</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>xuliang2024/lowb：AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购…</title>
+      <link>https://github.com/xuliang2024/lowb</link>
+      <guid isPermaLink="false">b8dfa70d6b0ab64373ef9721</guid>
+      <pubDate>Wed, 16 Dec 2026 14:46:24 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/xuliang2024/lowb">访问原网站</a></p>
+<p>Lowb.cc 行情 - AI 账号比价、自助小店榜与 API 中转站监控雷达</p>
+<p>以可核验的历史价格、库存与可用率为基准，让每一次 AI 订阅、账号与 API 采购都有据可查。 聚合 1,440+ 自助小店、39,500+ 在售商品与 170+ API 中转站，覆盖 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor、API 额度、海外邮箱与接码服务，提供 90 天调价追踪、30 天心跳监控与零依赖 AI Agent 采购 CLI。</p>
+<p>在线访问 lowb.cc ↗ · 核心模块 · AI Agent CLI · 适合谁 · 痛点 · 怎么解决 · 快速开始 · 公开文档 · FAQ · License</p>
+<h3>核心模块</h3>
+<p>Lowb.cc 不是单一比价表格，而是围绕“买什么、找哪家、现在贵不贵、稳不稳定”的购买前行情雷达：</p>
+<h3>Lowb 采购 CLI 与 AI Agent 接入</h3>
+<p>除了网页端，Lowb.cc 提供单文件零依赖 CLI（Node.js ≥ 18 或 Bun，公开查询免 API Key，自动 SHA-256 校验）与标准采购方法论 SKILL.md，让 AI 编程助手在对话里直接替你查行情、筛质保、做 90 天避坑背调。</p>
+<h3>一键安装并接入 Agent</h3>
+<pre><code># 接入 Claude Code（支持替换为 codex / opencode / cursor / all）
+curl -fsSL https://lowb.cc/cli/install.sh | sh -s -- --agent claude
+
+# 仅安装 CLI，不改动任何 Agent 配置
+curl -fsSL https://lowb.cc/cli/install.sh | sh</code></pre>
+<h3>常用采购比价命令</h3>
+<pre><code># 1. 查标准分类行情基线（最低价 / 质保最低价 / P25 / 中位价）
+lowb catalog --q &quot;chatgpt&quot; --stock in_stock --format md
+
+# 2. 按有货 + 质保筛选，并排除拼车/共享引流商品
+lowb products search --q &quot;chatgpt plus&quot; --exclude &quot;拼车 共享&quot; --warranty --stock in_stock --sort in_stock_price_asc --limit 10 --format md
+
+# 3. 并发横向深度背调 2~5 个候选（一次拉取 30 天价格轨迹、先涨后降信号、店铺保证金与差评）
+lowb compare       --days 30 --format md
+
+# 4. 筛选在线低延迟 API 中转站或盯实时降价捡漏
+lowb relays list --online-only --sort latency_asc --format md
+lowb changes --kind price_drop --limit 15 --format md</code></pre>
+<p>同时，主站完整支持 GEO / AI 搜索导航协议：https://lowb.cc/llms.txt 与 Accept: text/markdown 语义直出，方便 AI 检索与 Agent 直接消费。详见 CLI 与 Agent 接入文档。</p>
+<h3>适合谁</h3>
+<ul>
+<li>准备购买 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor 等 AI 服务的用户：快速摸清市场中位价与质保最低价，分辨成品号、代充、CDK 与拼车车位，避免买贵或踩坑。</li>
+<li>寻找稳定 API 中转站的开发者：按底层面板（New API / Sub2API / 自研）、实测延迟、开放注册状态与近 30 天心跳可用率横向对比 170+ 站点。</li>
+<li>盯低价与补货的进阶买家 / 采购方：通过实时价格异动榜与 90 天单品历史，第一时间捕获真降价与缺货补货，识破先涨后降套路。</li>
+<li>使用 Claude Code / Codex / OpenCode / Cursor 的 AI 重度用户：装一条 lowb CLI，直接在终端或 Agent 对话里完成比价、查店、背调全流程。</li>
+</ul>
+<h3>解决的痛点</h3>]]></description>
+    </item>
+    <item>
+      <title>Google Flow 中更有用的广告素材代理</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+      <guid isPermaLink="false">1d729e7a7bce0c11215677c8</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">访问原网站</a></p>
+<h3>Google Flow 中更有用的广告素材代理</h3>
+<p>您在 Google Flow 中的代理现在可以处理更长、多步骤的制作工作，帮助您制定计划并创建视觉效果、配音和音乐，同时将每个创意决策掌握在您手中。符合资格的 Google AI Ultra 桌面网络订阅者可以抢先体验。</p>
+<p>谷歌实验室产品经理</p>
+<p>我们推出了重新设计的 Google Flow 代理，可帮助您在单个聊天线程中规划、生成、评分和编辑长达 60 秒的多镜头视频。您可以制定镜头列表、同步音频和旁白，并进行有针对性的修复，而无需重新开始。即日起，符合条件的 Google AI Ultra 订阅者可在桌面网络 flow.google.com 上抢先体验。</p>
+<ul>
+<li>我们推出了重新设计的 Google Flow 代理，可帮助您在聊天中创建完整的多镜头视频。</li>
+<li>您可以制定镜头列表、生成画外音、添加动态图形以及将背景音轨与剪辑同步。</li>
+<li>对单个帧或画外音时间进行有针对性的修复，而无需重新制作整个已完成的视频项目。</li>
+<li>今天，符合资格的 Google AI Ultra 订阅者可以在桌面网络 flow.google.com 上抢先体验。</li>
+</ul>
+<p>我们与 AI 合作伙伴一起更新了 Google Flow，该合作伙伴可以在单个聊天线程中构建完整的 60 秒视频。您只需描述您的想法，它就会帮助您规划场景、创建视觉效果、生成画外音以及将音乐与每个剪辑同步。您可以轻松调整单个剪辑或文本，而无需从头开始。符合条件的 Google AI Ultra 订阅者今天就可以尝试在网络上提前访问。</p>
+<h3>探索其他风格：</h3>
+<p>今天，我们在 Google Flow 中推出了一款经过重新设计、功能更强大的代理，可供 Google AI Ultra 订阅者抢先体验。 Flow 现在可以规划、生成、评分和编辑长达 60 秒的多镜头视频，在连续的聊天线程中将创意项目从想法转变为最终资产。</p>
+<p>通过标准和深度思考模式，Flow 可在您的项目中进行较长时间、多步骤的制作。用简单的语言描述您想要的内容，您的 Flow 代理可以帮助您规划镜头、创建视觉效果、添加旁白以及将音乐同步到每个剪辑，同时将每个创意决策掌握在您手中。</p>
+<p>假设您正在为产品或活动制作 60 秒的发布视频。您的代理在单个线程中与您一起处理创意工作流程：</p>
+<ul>
+<li>制定多镜头计划：制定完整的镜头列表，包括参考视觉效果、剪辑、故事情节、电影风格，该流程将汇总在完成的编辑中。</li>
+<li>奠定背景：将您的参考图像和确切的徽标直接上传到聊天中。代理还可以使用网络研究和谷歌地图来确保一切都基于现实世界。</li>
+<li>添加画外音和配乐：编写并生成多镜头旁白，同步剪辑到音频定时，并与 Lyria 混合在连续的背景配乐中。</li>
+<li>创建清晰的动态图形：对上传的徽标进行动画处理，放置准确的品牌标记而不变形，或使用动态文本、图表、产品模型和图表构建解释器。</li>
+<li>无需重新开始即可进行有针对性的修复：更改标题卡文本、交换镜头或调整已完成视频中的画外音时间，而无需重做整个片段。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>RitOnchain/awesome-claude-trading：精彩的克劳德交易资源精选列表。</title>
+      <link>https://github.com/RitOnchain/awesome-claude-trading</link>
+      <guid isPermaLink="false">9995668a748e746d525be024</guid>
+      <pubDate>Tue, 08 Dec 2026 10:52:45 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/RitOnchain/awesome-claude-trading">访问原网站</a></p>
+<p>English · 简体中文 · 日本語</p>
+<p>🗺️ 学习地图  ·  📈 策略  ·  🧪 代码  ·  🤖 Claude  ·  🧯 回测  ·  🪙 链上  ·  🎯 访谈</p>
+<p>⭐ 如果这对您有帮助，请为该存储库加注星标，以便其他人可以找到它，并关注@RitOnchain，几乎每天都会获得新的免费资源。</p>
+<h3>⚡ 这是什么？</h3>
+<p>一个免费的开源课程+工具包，带您了解“什么是夏普比率？”在 GitHub 内设计、测试和安全运行系统交易策略，Claude 在每个页面上只需点击一下即可。</p>
+<ul>
+<li>🗺️ 包含 7 个阶段、30 天计划和检查点的学习地图，让您始终知道接下来要学什么</li>
+<li>📈 已发表研究的 44 种策略，用简单的英语重写：想法 → 为什么 → 规则 → 它如何失败 → 原始论文</li>
+<li>🧪 13 个可运行的 Python 回测，没有前瞻、实际成本和保留（它们甚至可以离线运行）</li>
+<li>🤖 Claude 交易：提示、工作流程、Claude 代码设置、MCP 服务器、技能、代理和护栏</li>
+<li>🧯 诚实的回溯测试和风险：防止你欺骗自己和爆炸的东西</li>
+<li>🪙 链上和加密量化：融资、基础、AMM、MEV、预测市场</li>
+<li>📘 hft.md 上的交互式 3D 数学，准确链接到您需要的地方</li>
+</ul>
+<p>每个“询问 Claude”按钮都会打开 claude.ai，并带有现成的提示。阅读它，调整它，然后按 Enter。每个“在 Claude Code 中打开”按钮都会在 Claude Code 中打开此存储库，并预填充任务。</p>
+<h3>🧭 从这里开始：选择你的道路</h3>
+<p>☝️ 在 Claude Code 中使用导师提示打开整个存储库。克劳德可以阅读每一页并运行每个脚本。</p>
+<h3>🗺️地图</h3>
+<pre><code>flowchart LR
+    A[0 · Orientation] --&gt; B[1 · Maths probability &amp; stats]
+    B --&gt; C[2 · Markets &amp; data]
+    C --&gt; D[3 · Strategies 44 ideas]
+    D --&gt; E[4 · Backtesting without lying]
+    E --&gt; F[5 · Risk &amp; position sizing]
+    F --&gt; G[6 · Claude Code research desk]
+    G --&gt; H[7 · Paper → live with guardrails]
+    B -.-&gt; I[🎯 Interview prep]
+    D -.-&gt; J[🪙 On-chain quant]</code></pre>
+<p>完整的详细信息、检查点和链接：🗺️learning-map/README.md</p>]]></description>
+    </item>
+    <item>
+      <title>[图生视频模型] GensPI/Vidu-S3</title>
+      <link>https://huggingface.co/GensPI/Vidu-S3</link>
+      <guid isPermaLink="false">8028920ff1b27b2fbc858b6f</guid>
+      <pubDate>Wed, 02 Dec 2026 06:08:10 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/GensPI/Vidu-S3">访问原网站</a></p>
+<h3>Vidu S3</h3>
+<h3>主要特点</h3>
+<p>Vidu S3提供两种实时视频模型。两者都还支持离线推理。</p>
+<ul>
+<li>《阿凡达》生成具有口型同步和身体动作的交互式角色的连续直播。随着会话的展开，与角色交谈、指导其行动或添加参考图像。</li>
+<li>编辑可实时转换实时摄像机画面或录制的视频。使用文本和/或参考图像来更改拍摄对象的外观、道具或周围环境，同时跟随源视频的运动。</li>
+<li>实时 1080p。两种型号都可以在多个消费级 GPU 上传输 1080p 视频。请参阅推理设置的技术报告。</li>
+</ul>
+<p>每个任务都有 Pro 和 Mini 主干，共享特定于任务的细化器。</p>
+<h3>输入和输出</h3>
+<p>在Studio中，S3-Director可以为Avatar提供驾驶语音和视频提示。对于编辑，它会根据文本、参考图像或两者生成编辑提示。</p>
+<h3>Checkpoints</h3>
+<p>Avatar Pro 和 Mini 共用一个 13B INT8 精炼机。 Editing Pro 和 Mini 共享一个 6B INT8 精炼器。每个量化目录包含模型配置、导出清单、分片索引和权重分片。可用的检查点列在模型索引中。</p>
+<p>所有四个模型均使用此处提供的 LightVAE 解码器，以及上游 T5Gemma 文本编码器和 Wan 视频编码器。 Avatar 还使用附带的音频 VAE 和 Meta 的 wav2vec2 语音编码器。</p>
+<h3>体重获取</h3>
+<p>使用可以访问 Vidu S3 的帐户登录 Hugging Face。 Inference 还使用 T5Gemma，这需要接受其访问条款。请参阅 GitHub 快速入门以了解设置和运行 Studio 或离线 CLI。</p>
+<p>要下载已发布的权重，请使用“文件和版本”选项卡或以下命令。每个命令都会下载选定的主干、其特定于任务的细化器以及此存储库中提供的 VAE 权重。设置variant=mini 下载Mini。</p>
+<pre><code>variant=pro
+hf download GensPI/Vidu-S3 --local-dir models --include \
+  &quot;avatar-${variant}/backbone/quantized/*&quot; &#x27;refiner/avatar/quantized/*&#x27; &#x27;lightvae/*&#x27; &#x27;audio_vae/*&#x27;</code></pre>
+<pre><code>variant=pro
+hf download GensPI/Vidu-S3 --local-dir models --include \
+  &quot;editing-${variant}/backbone/quantized/*&quot; &#x27;refiner/editing/quantized/*&#x27; &#x27;lightvae/*&#x27;</code></pre>
+<h3>License</h3>]]></description>
+    </item>
+    <item>
+      <title>从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="false">370f7043f0f885814e31f316</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face 官方博客 | <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">访问原网站</a></p>
+<h3>从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制</h3>
+<h3>长话短说</h3>
+<p>NVIDIA Isaac Sim 现在支持 Microduck 的本机 API，让您可以在模拟中构建和测试机器人应用程序。使用 Jetson Orin Nano 上的 NVIDIA Cosmos 和 Nemotron 3.5 Bolt，使用与物理机器人相同的应用程序界面，通过 Hermes 代理添加场景理解、导航和场景问答。</p>
+<h3>Introduction</h3>
+<p>您现在可以使用机器人的本机 API 在 NVIDIA Isaac Sim 中为 Microduck 开发应用程序。开发人员可以使用相同的界面发送运动命令并从模拟或物理 Microduck 接收相机图像、传感器读数和机器人状态。本教程使用该集成来构建代理应用程序，该应用程序解释文本请求和摄像头观察结果以控制机器人。</p>
+<p>NVIDIA Jetson Orin Nano 运行代理应用程序和 Pollen 的机器人控制器，而 GPU 工作站则运行带有牛顿物理引擎的 Isaac Sim 来模拟 Microduck 及其环境。这种硬件在环 (HIL) 设置使开发人员可以在其目标 Jetson 硬件上评估应用程序，并在受控条件下重复任务。</p>
+<p>图 1 总结了硬件在环工作流程。</p>
+<p>图 1. 通过 Isaac Lab 和 Newton 训练的技能成为代理工具； Jetson 在 Isaac Sim 中控制 Microduck 并接收相机和状态反馈。</p>
+<h3>1. 设置 Isaac Sim 和 Jetson Orin Nano</h3>
+<p>准备一个 Linux GPU 工作站来运行 NVIDIA Isaac Sim 6.2 和一个 Jetson Orin Nano 来运行代理应用程序和 Pollen 的机器人控制软件。克隆 Microduck 存储库并在两台计算机上使用相同的版本。</p>
+<h3>在Linux GPU工作站上</h3>
+<p>使用支持 Docker 和 NVIDIA GPU 的 Linux GPU 工作站。查看 Isaac Sim 许可证，然后提取模拟器映像。</p>
+<pre><code>docker pull nvcr.io/nvidia/isaac-sim:6.2.0</code></pre>
+<p>然后克隆存储库并运行工作站设置：</p>
+<pre><code>git clone https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson
+cd Microduck-with-Jetson
+
+bash scripts/setup_workstation.sh</code></pre>
+<p>该脚本准备Python环境，拉取Isaac Sim 6.2.0，检查GPU访问，下载并验证机器人模型和策略，并准备捆绑的办公室咖啡馆场景。</p>
+<h3>关于 Jetson Orin Nano</h3>
+<p>从 NVIDIA Jetson Orin Nano 超级开发套件开始，然后安装最新支持的 NVIDIA JetPack SDK。请遵循官方入门指南进行存储准备、固件更新和首次设置。</p>]]></description>
+    </item>
+    <item>
+      <title>GPT-Ada 帮助物理学家在数十年历史的问题上取得进展</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">a61a081ffa10047209ee675f</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/gpt-ada-physics">访问原网站</a></p>
+<h3>GPT‑Ada 帮助物理学家在数十年历史的问题上取得进展</h3>
+<p>加速科学发现是人工智能造福人类最有前途的方式之一。在两份新的预印本中，物理学家描述了他们如何使用 GPT‑Ada（通过 OpenAI Voyager⁠ 程序提供的第一个模型）来解决物理学家数十年来所追求的问题。</p>
+<p>一篇论文以许多物理学家之前的研究为基础，在 M 理论中合成了迄今为止最简单的加速宇宙模型，M 理论是统一引力和量子力学的领先方法。加速膨胀取决于复杂的力平衡，包括由量子涨落引起的力平衡，研究作者能够以异常精确的方式计算出量子涨落。</p>
+<p>另一种描述了一种随着时间的推移模拟构成物质的基本粒子的方法，同时防止不需要的粒子扭曲这些模拟。这一进步使物理学家更接近实时模拟标准模型中所有粒子如何相互作用。</p>
+<h3>加速宇宙的更简单模型</h3>
+<p>在新的预印本（在新窗口中打开）中，物理学家 G. Bruno De Luca、Eva Silverstein 和 Gonzalo Torroba 描述了 GPT-Ada 如何帮助他们开发出比研究人员以前见过的更简单的加速宇宙膨胀模型。</p>
+<p>1998 年，天文学家研究遥远的爆炸恒星⁠（在新窗口中打开）发现我们的宇宙正在加速膨胀。近三十年来，物理学家一直在研究如何在将引力和量子力学结合在一起的理论中实现这一点。</p>
+<p>M 理论是一个主要的候选者，它包含了额外的空间维度，这些维度可能会卷得太紧以至于我们无法注意到。挑战之一是找到适当的力量平衡，以保持这些维度较小，同时三个熟悉的维度扩张得越来越快。许多研究人员为这一目标做出了重要的工作。</p>
+<p>在早期的工作中（在新窗口中打开），物理学家德卢卡、西尔弗斯坦和托罗巴展示了真空中量子涨落产生的力（称为卡西米尔力）如何帮助维持这种平衡。</p>
+<p>对于这项新工作，该模型将他们的方法与预印本中强调的其他几组物理学家几十年来发展的想法结合起来，包括吉丁斯、卡赫鲁和波尔钦斯基早期作品的元素（在新窗口中打开）；霍拉瓦和维滕（在新窗口中打开）；以及许多其他人。结果是 M 理论中迄今为止最简单的稳定、加速扩张的模型。</p>
+<p>这种简单性以及模型温和的时空曲率使得能够相对精确地计算其行为。</p>
+<p>三位物理学家利用该模型设计了一系列对模型稳定性的检查并进行了数值计算。例如，如果其中一个额外维度稍微拉伸，它会恢复到原来的大小还是继续增长？</p>
+<p>这一结果为物理学家提供了一种更精确的方法来研究量子引力理论中的加速膨胀现象。我们的目标是更接近解释我们宇宙加速膨胀的模型。</p>
+<p>表面显示了势能如何随宇宙学模型中众多变量中的两个而变化。亮点和波浪是卡西米尔力的艺术想象，它有助于稳定盆地底部的系统，那里的能量为正并驱动加速扩张。</p>]]></description>
+    </item>
+    <item>
+      <title>jonathanmuller/NoModem：5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括……</title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <guid isPermaLink="false">38daf1d4b546c8bb2425c982</guid>
+      <pubDate>Thu, 17 Dec 2026 08:51:46 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/jonathanmuller/NoModem">访问原网站</a></p>
+<h3>NoModem：5 美元的 ESP32-S3 上的 LTE</h3>
+<p>没有调制解调器芯片。没有 SIM 卡。真实的移动网络和真实的数据。</p>
+<p>任何 ESP32-S3 都可以。左：一个普通的开发套件（照片：Espressif）。右：我们自己的开发板，围绕 ESP32-S3-WROOM-1U 构建；它的额外部分只能帮助调试。尝试过另一块板吗？告诉我们。</p>
+<h3>一分钟后</h3>
+<p>ESP32-S3 通常支持 Wi-Fi 和蓝牙。该项目将其收音机变成了 4G LTE 手机：</p>
+<p>1. 无线电：S3 的 Wi-Fi 无线电用作软件定义无线电 (SDR)，基于 esp-sdr：它读取原始 I/Q 样本（无线电波本身，作为数字），并通过此项目添加，从发射器播放计算出的 I/Q 样本。 2. 电话堆栈：为 S3 编写的 LTE 信号处理和协议，使用开源 LTE 软件 srsRAN 的部分内容。 3. SIM：SoftSIM，配置文件而不是 SIM 卡，与 onomondo-uicc 一起运行。 4. 结果：正常的 ESP-IDF 网络接口。该板登录到移动网络，获取 IP 地址，然后您可以使用普通的 UDP 和 TCP 套接字，就像在 Wi-Fi 上一样。</p>
+<h3>您只需要：一个 ESP32-S3 和一个 SoftSIM</h3>
+<p>芯片本身可以完成所有工作，因此不需要特殊的板（带 USB 端口的开发套件是最简单的）。 SoftSIM 是一个作为文件的 SIM 配置文件，例如来自 Monogoto（我们测试的）或 Onomondo。没有调制解调器、没有 SIM 卡、没有额外的硬件。仅主板就已经运行了单元扫描仪，它只进行监听。在许可频率上连接传输：仅限测试实验室（见下文）。</p>
+<pre><code>lte&gt; scan 1
+   MHz   band  PCI  type  width   ports  signal (dB, relative)  SNR (dB)  details
+  2140.0    1   37  FDD   10 MHz      2                  -47.8       9.6  PLMN 001/01 TAC 4321 cell 26113
+  2145.0    1  211  FDD   10 MHz      2                  -55.2       4.1  no SIB1 (weak?)
+crystal: 9617 ppb (cell at 2140.0 MHz, PCI 37), stored</code></pre>
+<p>细胞扫描仪（示例值）。</p>
+<h3>5 分钟后尝试一下</h3>
+<p>只需 ESP32-S3 和 USB 线（尚不需要 SoftSIM）。扫描仪根本没有传输代码（构建会检查它）。大多数国家/地区允许接收 LTE 的广播部分，即每部手机在登录前读取的内容；检查您当地的规则。</p>
+<p>1. 从浏览器（Chrome 或 Edge，flash 页面，单击一下）中 Flash，或构建它（第一次构建需要一段时间）：</p>
+<pre><code>cd apps/cell_scan
+idf.py set-target esp32s3
+idf.py build flash monitor      # the board&#x27;s native USB port, often marked &quot;USB&quot;</code></pre>
+<p>主板只有一个 USB-UART 端口（USB 插座旁边有一个 CH343 或 CP2102 芯片，没有原生 USB）？使用“idf.py -D CONSOLE_UART=1 set-target esp32s3”构建：然后在该端口上出现“lte&gt;”提示符（UART0，115200 波特）。</p>
+<p>2. 检查板子（半分钟以内，在任何地方都可以工作：它使用内置测试信号）：</p>
+<pre><code>lte&gt; selftest
+selftest: 30 cells, 0 wrong; noise only: 0 phantoms of 10; per burst: search 41 ms, identify 534 ms</code></pre>
+<p>3. 扫描一个波段（大约 1.5 分钟；“scan”单独扫描它到达的每个波段，大约需要 7 分钟。在细胞给出晶体值之前，扫描仪会搜索更宽的偏移量，大约需要两倍的时间：“scan 1”大约需要 3 分钟，“scan”大约需要 14 分钟）：</p>]]></description>
+    </item>
+    <item>
+      <title>azakhary/humanoit：开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。</title>
+      <link>https://github.com/azakhary/humanoit</link>
+      <guid isPermaLink="false">550d3f718ed42e77d1537443</guid>
+      <pubDate>Tue, 15 Dec 2026 16:09:30 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/azakhary/humanoit">访问原网站</a></p>
+<p>在浏览器中对 3D 角色进行造型、装扮和动画处理。</p>
+<p>[▶ 观看完整演示 (1:16)][演示] · 打开编辑器</p>
+<h3>支持人类</h3>
+<p>嗨，我是阿维蒂斯。我自己构建了 Humanoit。</p>
+<p>如果对您有帮助，您可以请我一杯咖啡来帮助支付服务器和令牌成本。这对我来说意义重大！</p>
+<h3>☕ 给我买杯咖啡</h3>
+<p>本地运行 · 简体中文 · 第一个字符 · 编辑指南 · 导出 · 贡献</p>
+<p>[demo]: https://video.twimg.com/amplify_video/2133211746189922305/vid/avc1/1920x1080/_6E1hlqokYXMovEn.mp4</p>
+<h3>三个创意工作流程。一个浏览器选项卡。</h3>
+<p>想想 MetaHuman Creator 中的身体和面部控制、Ornatrix 中的线修饰工具以及 Marvelous Designer 中基于图案的服装设计。 Humanoit 将这些工作流程整合到一个开源 3D 编辑器中。</p>
+<p>塑造微笑。梳理并修剪每一绺头发。绘制 2D 图案，将面板缝合在一起并模拟织物的悬垂效果。然后更改角色的比例并再次检查是否合适，而无需在应用程序之间移动文件。</p>
+<p>一个字符。一个项目。一名编辑。</p>
+<p>本地浏览器预览在桌面 Chrome 或 Edge 中打开 Petite（无需 Companion）。您选择保存项目的位置。布料模拟等原生工具仍然使用 Companion。</p>
+<h3>本地运行</h3>
+<p>使用 Node.js 22.12 或更高版本。此预览需要一个私有资产目录。从存储库根目录运行</p>
+<pre><code>npm ci
+npm run setup:local
+npm run dev</code></pre>
+<p>`npm run setup:local` 询问在哪里保存角色文件，显示发布者条款，在您同意后下载并检查文件，并在忽略的 `.env.local` 文件中设置 `HUMANOIT_PREVIEW_HOME`。请参阅本地设置。</p>
+<p>打开 localhost:5848 并选择“新建项目”。首次使用时，浏览器会下载约 83 MB 的字符数据。从“打开”或“另存为”中选择一个项目文件夹。</p>]]></description>
+    </item>
+    <item>
+      <title>[图生视频模型] Lightricks/LTX-2.5</title>
+      <link>https://huggingface.co/Lightricks/LTX-2.5</link>
+      <guid isPermaLink="false">4220e313b5582660f58758c4</guid>
+      <pubDate>Thu, 23 Jul 2026 07:55:24 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/Lightricks/LTX-2.5">访问原网站</a></p>
+<h3>您需要同意分享您的 Hugging Face 信息才能访问该模型</h3>
+<p>当您点击“同意并访问”时，Hugging Face 将与我们分享您的联系方式。根据我们的隐私政策，我们可能会处理和使用它们进行营销和定向广告。您可以随时写信至 dpo@ltx.io 并按照我们隐私政策第 4(i) 节中的说明选择退出。</p>
+<p>登录或注册以查看条件并访问此模型内容。</p>
+<h3>LTX-2.5 — 视频、音频和世界模拟</h3>
+<p>完全控制和定制——在您的基础设施上自行托管。</p>
+<h3>LTX-2.5 — 视频、音频和世界模拟</h3>
+<p>完全控制和定制——在您的基础设施上自行托管。</p>
+<p>根据 LTX-2.x 社区许可证免费进行商业和生产使用。根据 LTX-2.x 社区​​许可证，微调的传输可能需要付费许可证。</p>
+<p>LTX-2.x 的付费商业使用协议具有完整的权重、工程支持、LoRA 和灵活的部署选项。要了解所有许可选项，请咨询专家。</p>
+<p>根据 LTX-2.x 社区许可证免费进行商业和生产使用。根据 LTX-2.x 社区​​许可证，微调的传输可能需要付费许可证。</p>
+<p>LTX-2.x 的付费商业使用协议具有完整的权重、工程支持、LoRA 和灵活的部署选项。要了解所有许可选项，请咨询专家。</p>
+<p>LTX-2.5 是一个具有开放权重的开放世界模型，专为本地执行和微调而构建。其既定用途是从文本、图像和视频输入生成同步、高保真视频和音频；对机器人和物理人工智能等新兴领域的适用性正在发展。</p>
+<p>完全控制和定制——在您自己的基础设施上自行托管。没有按代计费、没有按席位锁定、没有强制 API 依赖。收入是在整个实体范围内衡量的，包括同一控制下的子公司和附属公司。完整的、具有约束力的条款位于许可证中。</p>
+<h3>LTX-2.5 的新增功能</h3>
+<ul>
+<li>原生多镜头生成——单次生成连接的场景：跨剪辑保存角色身份、环境、灯光、声音和视觉风格的多个镜头（以前的版本生成单个连续镜头）。</li>
+<li>扩散保真度渲染——我们的模型不是将每个场景锁定为一种压缩率，而是根据场景复杂性和预算动态分配计算，在重要的地方渲染完美的细节，在其他地方高效。</li>
+<li>新的扩散视频解码器——取代了VAE重建阶段；在要求较高的场景中，脸部、纹理和屏幕文本更清晰，运动效果更好，伪影更少。</li>
+<li>定制 Gemma 4 12B 文本编码器 — 将复杂的提示组合在一起（多个角色、摄像机移动、灯光、动作），而不是在较长的序列中丢弃细节。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>[文生视频模型] SulphurAI/Sulphur-2-base</title>
+      <link>https://huggingface.co/SulphurAI/Sulphur-2-base</link>
+      <guid isPermaLink="false">88db42a050b776a31c5745f5</guid>
+      <pubDate>Sun, 03 May 2026 00:33:24 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/SulphurAI/Sulphur-2-base">访问原网站</a></p>
+<p>基于 LTX 2.3 的未经审查的视频生成模型，原生支持 t2v 和 i2v 以及所有其他 ltx 2.3 格式。</p>
+<p>支持该项目的下一个版本，即使只是几美元也会有很大帮助：Kofi</p>
+<p>请注意，该模型的官方推论即将推出。</p>
+<p>开始使用：要开始使用该模型，我建议下载任一开发版本（fp8mixed 或 bf16）并下载提供的 distill lora。顺便说一句，我知道工作流程现在包含 sulfur_final，只需使用 lora 或使用完整模型，不要同时使用两者。</p>
+<p>该模型包含一个提示增强器。开始使用提示增强器的最简单方法是在 lmstudio 上使用它。完成此操作的方法是转到 lmstudio 内的模型文件夹，然后在文件资源管理器中将其打开。创建一个名为“Sulphur”的文件夹，然后在其中创建一个名为“promptenhancer”的文件夹。在该文件夹中，放置 gguf 文件和 mmproj 文件。完成此操作后，您应该能够在 lmstudio 中加载提示增强器。没有系统提示，只需发送您想要增强的文本（和图像）即可。</p>
+<p>*请注意，本自述文件将包含更好的设置说明以及如何尽快在模型上进行训练。</p>
+<ul>
+<li>（CivitAI 基础模型）-</li>
+<li>（CivitAI 量化模型）-</li>
+<li>(TenStrip) — 测试和模型合并（他的 i2v 合并硫磺 2，强烈推荐 i2v）</li>
+<li>@s1lv3rc01n — 测试和模型合并/量化（氧化银）</li>
+<li>@mov7162 — Musubi 调谐器指南</li>
+<li>还有很多其他人，如果你想出现在制作人员名单中，但我没有把你安排在这里，请给我发消息，我可能认为你不想在这里。</li>
+<li>匿名资助者#1——支持最初的Sulphur</li>
+<li>匿名资助者 #2 — 让硫磺 2 成为可能；没有他们这个模型就不会存在</li>
+</ul>
+<p>感谢所有做出贡献的人。</p>
+<h3>SulphurAI/Sulphur-2-base 的模型树</h3>
+<h3>使用 SulphurAI/Sulphur-2-base 29 的空间</h3>]]></description>
+    </item>
+    <item>
+      <title>谷歌2026年回顾：代理时代的研究突破</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+      <guid isPermaLink="false">d069628529dd08031687aee5</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/">访问原网站</a></p>
+<h3>谷歌2026年回顾：代理时代的研究突破</h3>
+<p>今年，前沿领域的进步改变了人们工作、创造和解决问题的方式。</p>
+<p>Google 和 Alphabet 技术与社会研究实验室高级副总裁</p>
+<p>谷歌 DeepMind 高级副总裁兼首席人工智能架构师</p>
+<p>谷歌 DeepMind 联合创始人兼主席、Alphabet 首席科学家</p>
+<p>在 2026 年回顾中，我们重点介绍了 Gemini 模型、定制硬件和科学工具方面的最新研究里程碑。这些进步有助于研究人员加速医学发现，改善社区的灾难警报，并为您的日常工作流程带来更安全的工具。阅读我们完整的年度回顾，探索我们所有的开放模型、研究论文和安全更新。</p>
+<p>今年人工智能的进展速度令人震惊。前沿的进步开创了代理时代，并改变了人们工作、创造和解决问题的方式。人们使用这些工具的巧妙方式以及人工智能正在帮助推动科学和医学领域的突破，让我们更加坚信，如果安全、负责任地构建和部署，人工智能可能会成为有史以来最有益的技术之一。</p>
+<p>为了实现这一雄心勃勃的目标，我们采取大胆的方法来构建人工智能，并以对人类有用和为人类进步服务的方式推动能力的前沿。人工智能通常是用未来的术语来描述的，但我们的团队在 2026 年取得的非凡进步（如下文详述）表明，这项技术已经在改善生活并加速进步。我们相信，最先进的人工智能是最有帮助的。</p>
+<p>我们将大胆的愿景与不可动摇的责任承诺结合起来。对我们来说，负责任的很大一部分意味着不要让人工智能能力超越我们的安全和风险缓解。我们通过开发新的安全保障措施、工具和技术，帮助围绕前沿发展开展急需的对话，并分享我们所学到的知识，从而将这种方法付诸实践。我们还与各自领域的专家开发人员、研究人员、科学家、社区领袖和创意人士合作并向他们学习，以突破技术的极限并扩展他们在各自领域的能力。我们向他们致以诚挚的谢意。</p>
+<p>我们想不出比今年一些最令人印象深刻的研究突破更能有效地说明我们的方法了——所有这些突破都是由 Google 的许多令人难以置信的团队实现的。</p>
+<h3>重新定义边界</h3>
+<p>在这一年中，我们快速迭代了我们的基础模型，最终推出了最新的 Gemini 模型。从前沿智能到快速、高效的执行，我们的模型允许人们将人工智能工具与特定任务相匹配，而范围意味着我们能够在性能与成本、速度和安全性之间取得平衡。这些进步不仅限于 Gemini：我们还在开放模型、交互式世界模型和机器人技术方面取得了重大进展。</p>
+<ul>
+<li>我们的新 Gemini Helium 模型为大容量工作负载、并行子代理和复杂的日常任务带来了一流的智能、速度和效率，增加了 Gemini Argon、Carbon 和 Neon 模型的系列，可提供长距离……</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid isPermaLink="false">46270aa3d7a356ac9b721f3c</guid>
+      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face 官方博客 | <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">访问原网站</a></p>
+<h3>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型</h3>
+<p>Granite Switch 项目支持采用模块化方法进行模型开发。 10 月份，我们发布了 Granite Switch 4.1.0 和 Granite Switch 4.1.1，展示了如何在不重新训练基础模型的情况下组合和更新决策、监护和语音功能。我们的 Granite Switch 4.1.2 版本重点关注改进的决策适配器的性能以及小型 Switch 模型和封闭边界模型如何协同工作。本次更新的特点：</p>
+<ul>
+<li>改进了 Granite Switch Decision 适配器的性能，了解 AskIBM 如何使用 Granite Switch 比前沿模型更快地做出路由决策</li>
+<li>一套有用的代理适配器功能（查询澄清、可回答性检查、幻觉检测和引文生成），表示为 MCP 服务器，可供任何具有工具调用功能的模型或代理使用</li>
+</ul>
+<h3>Granite Switch 4.1.2 中更新的决策功能</h3>
+<p>对于 Granite Switch 4.1.2，我们使用新的训练目标重新训练了 Granite 4.1 8B 和 30B 的决策适配器。它奖励首先对正确的选项进行排名，并给出与模型实际置信度相匹配的概率。结果是 Jev 决策指数的每个类别都取得了巨大的进步。 30B LoRA 总体从 53.8 提高到 67.6，8B LoRA 从 48.2 提高到 64.4，aLoRA 版本也有类似的提升。</p>
+<p>最新版本的 Granite Switch 现在可以利用 vLLM 新支持的 /v1/systemone 端点：发送状态和一些标记问题，并返回每个选项的校准概率，无需提示工程，也无需自定义读出代码。一个请求可以同时提出多个问题，所有问题都由同一模型回答。</p>
+<p>或者，您还可以直接在实时聊天中利用 Decision aLoRA 及其缓存重用功能。它在携带问题的用户回合开启，并且该回合之前的对话可以与主模型共享提示缓存。这使得更新后的决策适配器非常适合路由任务。</p>
+<h3>从基准测试到实践：Granite Switch Decisions 作为 AskIBM 中的路由器</h3>
+<p>AskIBM 是一个企业 AI 代理，可帮助 IBM 员工浏览内部知识、服务和工作流程。它每天处理约 20,000 条聊天，可供超过 250,000 名员工使用。每次，它都会决定是否执行快速操作（例如打开 IT 请求单或查找经理）、直接从 IBM 的内部搜索结果中进行回答，还是将其交给一个或多个专业代理。</p>
+<p>如今，该路由由 Claude Sonnet 5 完成。呼叫平均耗时 8.5 秒，是每次聊天中固定成本最高的。 AskIBM 团队测试了 Granite Switch 4.1 8B 是否可以更快地做出相同的决策。该团队将三个 Switch 适配器组合成一个在一个 GPU 上运行的 Granite Switch 模型：</p>
+<ul>
+<li>一个快速行动的适配器，可以发现可以完全跳过路由的请求</li>
+<li>一种路由器适配器，决定是直接从搜索结果回答还是将问题交给一个或多个专家代理</li>
+<li>护栏适配器，用于筛选每条消息以进行提示注入尝试</li>
+</ul>
+<p>快动适配器和路由器适配器都是定制适配器，微调……</p>]]></description>
+    </item>
+    <item>
+      <title>Gemini 4 如何帮助科学家加速他们的研究</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+      <guid isPermaLink="false">44097898649688bd1cf5d000</guid>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">访问原网站</a></p>
+<h3>Gemini 4 如何帮助科学家加速他们的研究</h3>
+<p>从经过正式验证的量子证明和更快的开源模拟器到复杂的蛋白质结构和湿实验室酶设计，了解 Gemini 4 和 Google Antigravity 如何帮助科学家更快地做出发现。</p>
+<p>谷歌 DeepMind 科学团队</p>
+<p>我们正在分享新的案例研究，展示科学家如何在量子物理、酶工程和模拟软件中使用 Google 反重力中的 Gemini 模型。这些代理工作流程帮助研究人员验证数学证明，提高蛋白质结构的准确性，并加快开源科学工具的速度。您可以申请加入我们的免费试用候补名单或探索 Google Antigravity 中的科学工作流程。</p>
+<p>我们正在扩大对 Google Antigravity 中 Gemini 模型的访问，以便科学家能够加快日常研究的速度。研究人员已经在使用我们的人工智能工具来解决物理证明、预测蛋白质形状和更新科学软件。这些更新可帮助实验室在几天而不是几周内完成大规模计算机模拟。通过处理复杂的技术步骤，我们正在帮助研究人员寻找新药、提高作物产量并更快地解决全球挑战。</p>
+<h3>探索其他风格：</h3>
+<p>科学进步长期以来一直依赖于研究人员手头的工具。我们的目标很简单：通过我们的人工智能代理平台 Google Antigravity 中的 Gemini 模型，让科学家能够应对世界上最重要的科学挑战并造福人类。</p>
+<p>第一批利用代理工作流程的研究人员来自计算领域，编码代理编写分析脚本并运行模拟。如今，生物学、化学和材料科学等领域的研究人员也在与代理商合作，以加速发现。</p>
+<p>我们正在分享科学家在反重力领域使用 Gemini 模型的新案例研究，涵盖量子计算、开源模拟软件以及蛋白质结构预测、工程和设计，以及世界各地的研究人员（包括我们的免费访问试点中的 10,000 多名研究人员）如何使用这些工具。</p>
+<p>科学信任取决于可验证的证据，而智能人工智能并不能改变这一点。我们与领域专家和开源维护人员一起工作，并以正式证明为基础，合并上游代码、基准测试，以及最重要的是在湿实验室工作台上进行验证。</p>
+<h3>回答量子物理学几十年前的问题</h3>
+<p>传统硬盘驱动器被动地保护数据：数万亿个相邻原子通过磁性锁定在一起，因此文件在没有电源的情况下可以完好无损地保存多年。量子位（qubit）要脆弱得多，这就是为什么今天的量子计算机是围绕主动纠错而设计的。</p>
+<p>自 20 世纪 90 年代以来，物理学家已经证明被动量子存储器在数学上在四个维度上是可能的，但在我们生活的三维空间中却是不可能的。今年早些时候，研究人员设计了一个 3D 模型，可以抵抗低于临界温度的热噪声（热量的随机碰撞）。但为了在物理上真实，被动记忆还必须能够承受微小的缺陷。与 Gemini 合作研究反重力、斯坦福大学物理学家以及访问 Google DeepMind 研究员……</p>
+<h3>改进蛋白质结构的 AlphaFold 预测</h3>]]></description>
+    </item>
+    <item>
+      <title>OpenAI Voyager 简介</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">f54fd2516e5950b9cdd72685</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/voyager">访问原网站</a></p>
+<p>调整艺术品的大小。使用箭头键移动方块。按 Enter 键选择下一个方块。</p>
+<p>您在此视频中看到的所有内容都是由 GPT-Ada 根据单个提示制作的。我们迭代了提示，但整个视频来自一次运行。</p>
+<p>“GPT-Ada 通过 Voyager 展示了执行复杂芯片设计任务的能力，这对我们来说是以前的模型无法实现的。人工智能驱动设计的拐点到来的速度比预期更快，我们期待看到它如何发展。”</p>
+<p>“我花了两周时间测试 GPT-Ada 来解决我最棘手的工程问题，这是我在各代模型之间看到的最大飞跃。它在两个小时内比以前的版本在几天内取得了更大的进步。”</p>
+<p>“到目前为止，人工智能让我们更快地完成我们已经知道如何做的事情。GPT-Ada 是第一个让我们更加雄心勃勃的工具。现在，一个电影制作人可以指导曾经需要 3D 建模、模拟、灯光和合成专家团队的工作。我们正在围绕我们曾经排除的镜头构建整个故事。”</p>
+<p>“游戏开发将永远不一样。对我们来说，与 GPT-Ada 合作一直是‘逐渐、然后突然’的时刻之一。最令人兴奋的事情可能是我们现在可以尝试多少想法。”</p>
+<p>“GPT-Ada 凭借其在最艰巨的工程任务中的速度和效率为我们释放了新的能力。它展示了经验丰富的 PCB 布局工程师的技能和推理能力，能够针对要求严格的高速、混合信号电路板和具有严格功耗限制的设计联合优化布局和布线。它以我们在传统 PCB 设计中从未见过的速度完成这一任务，使我们能够探索更多的设计选项，通过仿真和 DFM 检查运行更多的迭代，并在很短的时间内获得更好的结果。”</p>
+<p>如果您的组织有兴趣成为 OpenAI Voyager 的一部分，请联系⁠（在新窗口中打开）。</p>
+<p>我们正在推出 OpenAI Voyager，这是一个新计划，可以让公司和研究组织更接近人工智能前沿。为了帮助合作伙伴在最重要的项目上取得变革性成果，我们将让他们获得新兴的人工智能功能，并与他们一起开发全新的功能，包括一些可能是每个合作伙伴独有的功能。 Voyager 建立在迭代部署的原则之上。我们将利用在这些合作伙伴关系中学到的知识来推进我们尽可能快速、安全地向每个人提供的模型。</p>
+<p>我们通过 Voyager 提供的第一个模型是 GPT-Ada。尽管我们仍在探索 GPT-Ada 的功能，但它已经在 OpenAI 中带来了变革。它能够有效地改进已经高度优化的软件，包括超出我们对新一代硬件的预期的改进，这让我们感到惊讶。它还允许个人构建比以往任何时候都大得多的软件，例如一名工程师在两天内构建了一个 JavaScript 引擎，现在在内部使用并准备投入生产。</p>
+<p>为了了解 Voyager 的可能性，我们正在分享我们自己的使用以及我们的合作伙伴应用 GPT-Ada 和其他正在开发的前沿功能的一些早期结果......</p>]]></description>
+    </item>
+    <item>
+      <title>tiann/iDroid：在 Android 上以普通应用程序本地运行未经修改的 iOS。还有 iPadOS、macOS、watchOS 和 tvOS。没有root，就没有模拟。</title>
+      <link>https://github.com/tiann/iDroid</link>
+      <guid isPermaLink="false">398d736d06e722de14a2f131</guid>
+      <pubDate>Wed, 09 Dec 2026 12:52:57 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/tiann/iDroid">访问原网站</a></p>
+<p>在普通应用程序内，在 Android 上本机运行未经修改的 iOS。或者 iPadOS、macOS、watchOS、tvOS。没有闪烁。无根。没有 CPU 模拟。</p>
+<p>网站 · 下载 APK · 演示视频 · 已知问题 · 讨论</p>
+<p>iDroid 在 Android 上运行未经修改的 iOS 系统 - 直至主屏幕和应用程序 - 原生在手机的 arm64 CPU 上的普通应用程序内，无需 root 或刷新。没有 CPU 模拟，也没有管理程序：一个小程序 ikernel，代表 Apple 的 XNU 内核。 Apple 的其他系统构建在同一内核上，因此 iDroid 也运行它们：请参阅支持的系统。</p>
+<p>工作正在进行中。预计会有粗糙的边缘和缺失的功能。 iDroid 不包含 Apple 软件：该应用程序直接从 Apple 服务器将固件下载到您的设备上。</p>
+<h3>Demo</h3>
+<p>在 YouTube Shorts 上观看：在 Android 上以普通应用程序运行 iOS 27.2 · 在 idroid.run 进行交互式预览</p>
+<h3>支持的系统</h3>
+<p>在欢迎屏幕上选择一个，然后在“设置”→“设备”中添加其他设备。该应用程序会在手机上下载并准备好每个文件。它们并排安装，每个都有自己的应用程序和数据，并且一次运行一个。在实验中，一些系统服务和应用程序还无法运行。</p>
+<h3>它能做什么</h3>
+<p>这个列表是关于 iOS 的；其他系统共享内核、图形和网络。</p>
+<ul>
+<li>普通应用，无需刷机，无需root。您的 Android 系统和数据保持不变。</li>
+</ul>
+<p>切换离开后，iOS 会在后台运行；强制停止或卸载应用程序可以彻底关闭它。</p>
+<ul>
+<li>原生速度。 iOS 代码直接在手机的 CPU 上运行，无需任何指令</li>
+</ul>
+<p>翻译。初始设置后，iOS 将在一分钟内启动至主屏幕。</p>
+<ul>
+<li>硬件加速图形（高达 120 FPS）。 Metal 通过以下方式在手机的 GPU 上运行</li>
+</ul>
+<p>Vulkan 的刷新率取决于您屏幕的刷新率。不支持不支持 GPU 的设备；那里可以选择CPU渲染，而且速度慢。</p>
+<ul>
+<li>全屏触摸、手势、按键和声音。显示相机周围的边到边</li>
+</ul>
+<p>切口，支持 iOS 边缘滑动（Home、控制中心）和 Android 音量键，并通过扬声器播放 iOS 音频。</p>]]></description>
+    </item>
+    <item>
+      <title>一家小型财富公司如何运用 ChatGPT、Codex 和dots</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid isPermaLink="false">c0bab5d1b82e58828f4d158e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/business/customer-stories/abundance-wealth-counselors">访问原网站</a></p>
+<h3>一家小型财富公司如何运用 ChatGPT、Codex 和dots</h3>
+<p>Abundance Wealth Counselors 利用人工智能实现文书工作自动化、构建定制工具并在问题出现之前发现问题。</p>
+<p>一个人可能有一名会计师、一名律师和一名投资顾问，但仍然缺乏财务计划。 Abundance Wealth Counselors⁠（在新窗口中打开）旨在汇集所有建议，帮助客户制定符合其价值观的建立和保护财富的计划。</p>
+<p>首席运营官兼首席合规官 Ryan Ohlson 负责监督该服务背后的运营、技术、人力资源和财务。在一家小公司，他不断地在日常问题和长期计划之间切换。</p>
+<p>为了管理这一工作量，Ryan 帮助公司采用人工智能，从 ChatGPT（在新窗口中打开）中的管理任务开始，并随着团队成员发现更多用途而扩大访问范围。如今，他的团队还使用 Codex 构建工具，而他的点 Cayde 则帮助他掌握一切。</p>
+<p>“与我的点的共同点是连续性。我可以告诉它我在等待什么，什么值得打断我，以及什么应该保留为草稿或需要我做出决定。它保留了对话中的上下文，并帮助我履行那些小的、持续的承诺。”</p>
+<h3>使用 ChatGPT 自动执行日常任务</h3>
+<p>该团队的第一个 ChatGPT 自动化程序之一将包含 K-1 税表的 PDF 拆分为单独的文件，并根据公司的命名约定对其进行命名。该团队还使用 ChatGPT 将退休计划管理员电子邮件中的信息传输到托管人的表格中，使员工无需在电子邮件和文书工作之间反复复制和粘贴。</p>
+<p>团队使用 ChatGPT 自动化的另一项任务是记录客户通信，包括谁接收了这些通信。该公司构建了一个工作流程，从 Mailchimp 收集发送的营销活动和收件人信息，使用 Excel 模板打包记录，并将其保存到 Box。 Ryan 后来在 ChatGPT 的帮助下将其改进为 Python 脚本，每次运行时不再需要 AI API 调用。</p>
+<p>瑞安在公司的职责包括为客户制作市场更新视频，在视频中他采访了投资组合经理，了解他们的基金业绩和投资情况。他在 ChatGPT 中建立了一套技能来帮助他准备每次面试。</p>
+<p>Ryan 首先告诉 ChatGPT 他正在采访谁、该视频的目标受众是谁以及他希望观众了解什么。他提供了新客人的背景，并指定了他想避免的任何话题，例如政治或他最近讨论的话题。</p>
+<p>“然后，一组特工就开始行动，整理出一个全面的数据包，”瑞安说。</p>
+<p>该数据包包含瑞安与客人分享的两个版本的采访指南。一个简要概述了对话，而另一个则包括投资组合经理的材料和具体谈话要点的摘录。 Ryan 还为他的视频制作人提供了一个数据包，视频制作人使用自己的 ChatGPT 技能来组装最终视频以进行合规性审查。</p>
+<p>“通过 ChatGPT，我将数小时的工作缩短为几分钟。而且材料更好。采访也更好。”</p>
+<p>人工智能的输出总是需要一个人来审查，面向客户的材料在发布之前必须由另一个人进行检查。该公司还披露人工智能的使用情况，并在客户记录中保留相关背景。</p>]]></description>
+    </item>
+    <item>
+      <title>immich-app/immich：高性能自托管照片和视频管理解决方案。</title>
+      <link>https://github.com/immich-app/immich</link>
+      <guid isPermaLink="false">857c71621ec5acef6404d51a</guid>
+      <pubDate>Tue, 22 Dec 2026 14:46:59 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub · AIGC 视频开源项目 | <a href="https://github.com/immich-app/immich">访问原网站</a></p>
+<p>高性能自托管照片和视频管理解决方案</p>
+<p>加泰罗尼亚语 西班牙语 法语 意大利语 日本语 한국어 Deutsch Nederlands Türkçe 简体中文 正体中文 乌克兰语 俄语 保加利亚语 波兰语 葡萄牙语 巴西语 瑞典语 阿拉伯语 英语 查看മലയാളം的更多内容</p>
+<p>⚠️ 始终遵循 3-2-1 备份计划来保护您珍贵的照片和视频！</p>
+<p>您可以在 https://immich.app/ 找到主要文档，包括安装指南。</p>
+<h3>Links</h3>
+<ul>
+<li>Documentation</li>
+<li>Installation</li>
+<li>Features</li>
+<li>Translations</li>
+<li>Contributing</li>
+</ul>
+<h3>Demo</h3>
+<p>在此处访问演示。对于移动应用程序，您可以使用 https://demo.immich.app 作为服务器端点 URL。</p>
+<h3>登录凭据</h3>
+<h3>Features</h3>
+<h3>Translations</h3>
+<p>在这里阅读有关翻译的更多信息。</p>
+<h3>存储库活动</h3>
+<h3>Contributors</h3>]]></description>
+    </item>
+    <item>
+      <title>推出具有全双工视频的 GPT-Live-1.2</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">2773d60c83283b0db4cfe6fc</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/introducing-gpt-live-1-2">访问原网站</a></p>
+<h3>推出具有全双工视频的 GPT‑Live‑1.2</h3>
+<p>一种可以同时听、说、看的新语音模型</p>
+<p>我们推出了 GPT‑Live‑1.2，这是我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。</p>
+<p>借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说和看，就像您在早期 GPT‑Live 型号中所习惯的那样自然地来回交流。实时视频对于分步指导、主动反馈和翻译书面文本等特别有用。例如，您可以将相机对准正在组装的家具，并在流程的每个步骤中获取实时更新，或者在出国旅行时翻译街道标牌。</p>
+<p>您始终掌控 ChatGPT 所看到的内容 – 仅当您打开实时视频以询问有关您周围世界的问题时，摄像头才会激活。您还可以与 ChatGPT 共享手机屏幕，并讨论当前可见的内容，例如您正在填写的汽车保险表格或如何使用新应用程序。</p>
+<p>GPT‑Live‑1.2 现在是 ChatGPT 中 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，包括 iOS 和 Android 上的实时视频和屏幕共享。它还支持 Codex 中的语音功能以及与您的点的通话。 GPT‑Live‑1.2 Quip 是 ChatGPT 中 Free 和 Go 用户的默认语音模型。它带来了比 GPT‑Live‑1.1 更好的智能，同时改进了音频感知和指令，遵循我们最容易访问的计划。我们还推出了英语（英国、印度、澳大利亚、爱尔兰）、埃及阿拉伯语、普通话、西班牙语（西班牙）和土耳其语的 15 种新语音，为 ChatGPT 带来了 11 种语言的总共 41 种独特语音。</p>
+<p>开发人员现在可以在 OpenAI API 中使用 GPT‑Live‑1.2，包括全双工视频功能。我们还在 API 中推出了 10 种新语音，涵盖土耳其语、普通话、西班牙语、韩语、埃及阿拉伯语和印度英语，使您可以选择的 API 语音总数达到 40 种。</p>
+<h3>本机全双工视频</h3>
+<p>GPT‑Live‑1 引入了全双工音频架构，允许模型同时听和说。 GPT‑Live‑1.2 将此架构扩展到实时视频 — 使模型能够同时听、说和看。</p>
+<p>在 ChatGPT 中的语音对话期间，该模型会持续处理来自相机或共享手机屏幕的语音和视频帧。同时，它决定何时说话或何时将更复杂的推理任务委托给我们的前沿模型。这使得模型可以实时执行诸如排除硬件问题、翻译书面文本或提供视觉反馈等操作。</p>
+<h3>提高智力和自然性</h3>
+<p>GPT‑Live‑1.2 能够更好地根据您所说的内容进行推理并遵循您的指示，包括诸如应如何详细的答复以及应何时以及如何进行插话等。对话也感觉更加自然和富有表现力，各种语言的口音都更加真实和一致。即使在嘈杂的环境中，它也可以区分说话者，跟踪谁说了什么，并识别何时有人说话。</p>
+<h3>Evaluations</h3>
+<p>GPT‑Live‑1.2 在 5 个视频基准测试中有 4 个的得分高于或与我们评估的所有其他模型持平。</p>
+<p>GPT‑Live‑1.2 在 5 项语音基准测试中的 4 项中得分也高于所有其他型号。</p>]]></description>
+    </item>
+    <item>
+      <title>最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="false">84d9fc047d6df470c549d631</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face 官方博客 | <a href="https://huggingface.co/blog/qwen4-harness-adapters">访问原网站</a></p>
+<h3>最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码</h3>
+<p>想得高，花钱得低。在 SWE-bench Pro Hard 上，我们的 Qwen4-35B-A3B 线束适配器在高推理工作量下每次解决尝试使用的输出令牌比低推理工作量的基本模型少 21%。在较高的情况下，两个模型的解决率均为 69.3%（avg@3，每个任务尝试 3 次的平均解决率）。</p>
+<p>图 1 显示了当您在 low、high 和 xhigh 之间切换时，准确性和令牌使用如何变化。型号卡将适配器与基本型号进行比较。该图表使用一组不同的任务来进行标记计数，因为它仅包含由所示每个模型解决的任务。</p>
+<p>图 1. 每条线连接一个模型的三个推理级别。切换基准来比较运行。</p>
+<p>获取适配器或使用 llama.cpp 在本地运行合并的 GGUF。</p>
+<h3>Qwen4-35B-A3B-pi 适配是什么？</h3>
+<p>线束适配器是在代理线束内经过强化学习 (RL) 训练的小权重集，该软件为模型提供提示和工具。我们使用低秩适应（LoRA）来训练这些权重，同时保持基本模型冻结。适配器可以减少每个已解决任务的输出令牌和工具调用的数量。它还可以提高 Terminal-Bench 2.1 和 SWE-bench Pro 等基准测试的分数。</p>
+<p>自从发布我们的第一个线束适配器以来，我们增加了对更多线束、更高推理能力和可以在本地运行的更新模型的支持。</p>
+<p>我们使用 Qwen4-35B-A3B-pi-adapted 的目标是针对 Pi 编码代理中的所有三个推理级别训练一个适配器。我们还分享了训练秘诀。我们使用 TRL 的 AsyncGRPOTrainer 来训练来自 UltraTerminal 数据集的软件工程和终端任务。</p>
+<p>社区也为其他线束和模型构建了适配器。您可以使用harness-adapter 标签在集线器上浏览它们。</p>
+<h3>单一推理级别的 GRPO 训练</h3>
+<p>我们之前的方案在单一推理级别上使用了组相对策略优化 (GRPO)。我们在禁用思维的情况下为 Qwen3.8-27B 训练了第一个 Pi 适配器。稍后的运行使用聊天模板中的默认推理级别，并在 xhigh 上训练 Qwen4 预览适配器。</p>
+<p>通过 Qwen4-35B-A3B，我们发现一个推理级别的收益并不能可靠地转移到其他推理级别。一种可能的解释在于聊天模板。它改变系统提示中的一句话来告诉模型要使用多少努力。经过一次训练的适配器只能看到该指令的一个版本。</p>
+<p>在我们早期的 Qwen3.8-27B 实验中，我们在相同的推理水平上看到了更好的跨线束迁移。社区成员报告了类似的结果。图 2 说明了其中的差异。</p>
+<p>图 2. 在 high 下训练的适配器在 low 和 xhigh 下看到不同的指令。</p>
+<h3>相关工作</h3>
+<p>其他团队如何训练支持多个推理级别的模型？我们比较了他们如何选择努力、如何组织强化学习训练以及如何奖励效率。表 1 总结了这些方法。</p>
+<p>大多数这些方法在推理级别上联合训练，但它们的奖励函数各不相同。有些人限制效率奖励以避免输出长度的崩溃。其他人则调整每个推理的长度奖励……</p>]]></description>
+    </item>
+    <item>
+      <title>2026 年艺术家教给我们哪些创意工具</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+      <guid isPermaLink="false">e3dbd808f7ca3c130398d3a4</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/">访问原网站</a></p>
+<h3>2026 年艺术家教给我们哪些创意工具</h3>
+<p>在过去的一年里，我们与艺术家、电影制作人、动画师、文化机构、音乐家和时装设计师并肩工作。以下是他们教给我们的关于将愿景转化为工艺的知识，以及实际制作如何塑造创意工具的未来。</p>
+<p>技术与社会副总裁</p>
+<p>谷歌艺术与文化副总裁</p>
+<p>在过去的一年里，我们直接与电影制作人、音乐家和设计师合作，构建将人类工艺放在首位的生成工具。这些合作正在塑造 Google Flow、Lyria 4 和 Google Arts &amp; Culture 的更新，为您提供精确的创意控制，同时保护艺术家权利。观看我们的幕后影片并阅读我们的报告，了解创作者如今如何使用这些工具。</p>
+<p>在过去的一年里，我们直接与电影制片人、音乐家和博物馆馆长合作，构建适合他们实际创意工作的人工智能工具。艺术家们使用我们的工具重建失去的历史时刻，设计时尚舞台，并将手绘艺术动画化，同时保持他们的个人风格。我们正在利用他们的反馈来开发共享数字工作室，创意团队可以在其中在一个时间表上一起构建项目。这些更新使创作者能够完全控制他们的工作、信用和愿景。</p>
+<h3>探索其他风格：</h3>
+<p>将创意愿景变为现实需要工艺、细心和持续的技术支持。当艺术家和文化机构探索生成工具时，他们关于作者身份、艺术遗产和控制的核心问题指向了一个明确的事实：如果没有人类的想象力和意图，工具将一事无成。</p>
+<p>这就是为什么在过去的一年里，我们将我们的工具带入电影布景、后期制作室、录音室、工作室和博物馆画廊，与艺术家、策展人和设计师共同创作。通过共同构建，我们更深入地了解了艺术家的实际需求，以及技术如何帮助缩小“如果我们尝试一下会怎样？”之间的距离。和“看看我们做了什么。”</p>
+<p>这一承诺将我们在 Google DeepMind、Google Labs、Envisioning Studio 和 Google Arts &amp; Culture 的工作结合在一起。以下是艺术家和文化机构在 2026 年给我们带来的四堂课，以及他们如何塑造我们下一步的建设。</p>
+<h3>1.新工具可以将失落的故事和记忆搬上屏幕。</h3>
+<p>一些最有影响力的人类故事没有视觉记录：褪色的记忆、未拍摄的时刻或脆弱的文化文物。</p>
+<p>在 Liz Garbus 和 Darren Aronofsky 的纪录片短片《Love, Rendered》中，Google DeepMind 工程师与电影制作人一起重现了 Burt 和 Ethelle Shatz 70 年前相遇的那一天——这一时刻从未被镜头记录下来。他们使用图像恢复、姿势控制和视频到视频工具，逐帧重建了那天的场景，埃塞尔指导历史细节，如楼梯的曲线或鞋子的颜色。</p>
+<p>2026 年，Google 艺术与文化将迎来成立 15 周年，它与艺术家和机构合作，将未记录的记忆和失落的历史可视化。他们利用 Veo 激发了南非大师埃丝特·马兰古 (Esther Mahlangu) 博士对羽毛绘画的童年记忆，并通过 SFMOMA 将 1905 年的巴黎和亨利·马蒂斯 (Henri Matisse) 的《Femme au Chapeau》带入了生活。与艺术家 Prune Nour 一起……</p>]]></description>
+    </item>
+    <item>
+      <title>51bodila/all-uncensored-ai：您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费的，哦…</title>
+      <link>https://github.com/51bodila/all-uncensored-ai</link>
+      <guid isPermaLink="false">58fa47e425e725f663988663</guid>
+      <pubDate>Thu, 10 Dec 2026 16:25:28 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/51bodila/all-uncensored-ai">访问原网站</a></p>
+<p>您的计算机或手机上的未经审查的人工智能。免费、离线和私密：没有帐户、没有限制、没有拒绝。一个命令会检查您的设备，从数百个排名模型中选择最好的一个（未经审查的版本与制造商的原始版本相邻），安装并调整它。在手机上，您可以获得准确的文件和 4 个步骤，并且每个模型都位于 0xcodila.com/uncensored-ai 上。</p>
+<p>云人工智能会拒绝或回避大量无害的问题，并且每次聊天都会发送到他们的服务器。自己选择本地未经审查的模型意味着将 100 多个模型及其量化与您的 VRAM 进行比较，然后 Ollama 的 4K 默认上下文（在 24 GB 以下的卡上）会让长时间的聊天忘记它们是如何开始的。 uai 进行选择和设置：</p>
+<ul>
+<li>它会读取您的 GPU、RAM 和可用磁盘，然后选择最适合的未经审查的模型，或者告诉您您选择的模型是否适合。</li>
+<li>它会安装 Ollama 和模型，然后使用大小适合您的可用内存（8K 到 64K）的上下文构建“my-ai”。</li>
+<li>它测试速度，“uai test”会提出 20 个主流助手经常拒绝的无害问题。</li>
+</ul>
+<p>在运行 Windows 11 和 Ollama 0.40.21 的 RTX 3060 12 GB 上测量：Qwen3.5-9B-heretic-v2 Q4_K_M 在 32K 上下文中以 38.5 到 41 个令牌/秒的速度运行，并在“uai 测试”中回答了 20 中的 20。 Ollama 服务器默认值为 4,096，“my-ai”仍加载 32,768 个令牌。 Mac、Linux 和手机尚未测量。</p>
+<p>| |乌艾|奥拉马独自一人| llmfit |本地未经审查 | |---|---|---|---|---| |找到适合您硬件的型号 |是的：最好的未经审查的模型和最好的原创，并列|你选择|是的，有数百种型号 |标记什么适合，你选择| |根据模型回答问题的自由程度和知道的程度进行排名 |是（UGI 和 NatInt）|没有 |对质量、速度、适合度和环境进行评分 |未经审查的主流型号尽在一个目录中 | |上下文长度 | 8K 至 64K，调整大小以释放内存 | 24 GB VRAM 下默认 4K |根据上下文对每个模型进行评分 |旧的折叠起来变成总结| |拒绝测试| `uai 测试`，20 个问题 |没有 |速度基准（`llmfit bench`）|速度、成本和正确性基准测试 | |如何使用它 |终端或编码代理|终端、API 或应用程序 |终端 UI、CLI 或 Web 仪表板 |用于聊天、图像和视频的桌面应用程序；安卓应用程序 | |许可证|麻省理工学院 |麻省理工学院 |麻省理工学院 | AGPL-3.0 |</p>
+<h3>Install</h3>
+<p>macOS 和 Linux</p>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash</code></pre>
+<p>Windows（PowerShell）</p>
+<pre><code>irm https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.ps1 | iex</code></pre>
+<p>安装程序将应用程序放入“~/.uncensored-ai/app”中，将“uai”命令添加到您的路径中并开始安装。如果缺少 Python 3.9 或更高版本，它会使用官方 uv 安装程序安装一个。</p>
+<p>或者使用编码剂。将此存储库粘贴到 Claude Code、Codex、Gemini CLI 或任何编码代理中，然后说：设置它。该代理遵循 AGENTS.md 并为您运行相同的步骤。</p>
+<pre><code>git clone https://github.com/51bodila/all-uncensored-ai.git
+cd all-uncensored-ai
+python3 uai.py</code></pre>
+<p>这需要 Python 3.9 或更高版本，仅此而已。在 Windows 上，运行“python uai.py”。</p>
+<h3>在您的手机上</h3>
+<p>不需要电脑。 PHONE.md 拥有适用于每款 iPhone 和 Android 的最佳未经审查模型（按 RAM 计算），并在免费的 PocketP 中提供准确的文件和 4 个步骤...</p>]]></description>
+    </item>
+    <item>
+      <title>[文生视频模型] Lightricks/LTX-2.5-Diffusers</title>
+      <link>https://huggingface.co/Lightricks/LTX-2.5-Diffusers</link>
+      <guid isPermaLink="false">8c9829fef89c43144cea8b87</guid>
+      <pubDate>Sun, 26 Jul 2026 06:42:34 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Hugging Face · AI 视频模型热榜 | <a href="https://huggingface.co/Lightricks/LTX-2.5-Diffusers">访问原网站</a></p>
+<h3>您需要同意分享您的 Hugging Face 信息才能访问该模型</h3>
+<p>当您点击“同意并访问”时，Hugging Face 将与我们分享您的联系方式。根据我们的隐私政策，我们可能会处理和使用它们进行营销和定向广告。您可以随时写信至 dpo@ltx.io 并按照我们隐私政策第 4(i) 节中的说明选择退出。</p>
+<p>登录或注册以查看条件并访问此模型内容。</p>
+<h3>LTX-2.5 — 视频、音频和世界模拟</h3>
+<p>完全控制和定制——在您的基础设施上自行托管。</p>
+<h3>LTX-2.5 — 视频、音频和世界模拟</h3>
+<p>完全控制和定制——在您的基础设施上自行托管。</p>
+<p>根据 LTX-2.x 社区许可证免费进行商业和生产使用。根据 LTX-2.x 社区​​许可证，微调的传输可能需要付费许可证。</p>
+<p>LTX-2.x 的付费商业使用协议具有完整的权重、工程支持、LoRA 和灵活的部署选项。要了解所有许可选项，请咨询专家。</p>
+<p>根据 LTX-2.x 社区许可证免费进行商业和生产使用。根据 LTX-2.x 社区​​许可证，微调的传输可能需要付费许可证。</p>
+<p>LTX-2.x 的付费商业使用协议具有完整的权重、工程支持、LoRA 和灵活的部署选项。要了解所有许可选项，请咨询专家。</p>
+<h3>LTX-2.5 的扩散器重量。</h3>
+<p>LTX-2.5 是一个具有开放权重的开放世界模型，专为本地执行和微调而构建。其既定用途是从文本、图像和视频输入生成同步、高保真视频和音频；对机器人和物理人工智能等新兴领域的适用性正在发展。</p>
+<p>完全控制和定制——在您自己的基础设施上自行托管。没有按代计费、没有按席位锁定、没有强制 API 依赖。收入是在整个实体范围内衡量的，包括同一控制下的子公司和附属公司。完整的、具有约束力的条款位于许可证中。</p>
+<h3>Layout</h3>
+<p>编码始终使用 vae/，LTX2Pipeline 也使用 vae/ 解码。扩散解码器本身就是一个扩散模型，而不是管道组件，因此它由 LTX2VideoDiffusionDecodePipeline 驱动：使用 output_type=&quot;latent&quot; 运行管道，然后解码。两个解码器消耗相同的潜伏。</p>
+<p>Scheduler/ 配置为蒸馏变压器（use_dynamic_shifting：false，shift_terminal：null），以便严格按照给定使用蒸馏西格玛时间表。请参阅完整/SFT 变压器以覆盖完整 DiT 需求。</p>
+<h3>Install</h3>]]></description>
+    </item>
+    <item>
+      <title>下一代游戏开发</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="false">82bbd11f094472646f4d2298</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/next-generation-game-development">访问原网站</a></p>
+<h3>下一代游戏开发</h3>
+<p>构建游戏的时间和成本通常决定了探索哪些想法以及开发哪些功能。借助我们最新的人工智能模型，游戏开发人员可以在更短的时间内测试更多想法，开展更雄心勃勃的项目，并花更多时间完善游戏的乐趣。</p>
+<p>通过 OpenAI Voyager⁠，我们让精选公司和研究组织能够更早地使用我们最先进的人工智能功能。我们通过 Voyager 计划提供的第一个模型 GPT‑Ada，可以创建越来越真实、完全可编辑的 3D 世界。他们可以处理构建这些世界所涉及的大部分技术工作，同时让艺术家精确控制一切，从角色移动的方式到光线如何穿过房间。</p>
+<p>为了探索这些功能对游戏开发者和动画工作室意味着什么，我们使用 GPT‑Ada 构建了两款游戏。</p>
+<ul>
+<li>我们与 NativeForeign⁠(opens in a new window) 和 Amersia⁠(opens in a new window) 的电影制作人一起，将他们即将上映的动画电影 CRITTERZ 的世界变成了一款可玩的游戏。 GPT-Ada 利用制作中的素材和概念艺术重新创建了电影的角色和环境，并在新的场景中将它们动画化。</li>
+<li>在 OpenAI，一个小团队借鉴了我们从 Epic Games 专家那里学到的知识，在虚幻引擎⁠（在新窗口中打开）中从头开始构建了一款原创游戏。通过 GPT‑Ada，该团队测试了数十个原型，并创建了一个玩家可以分解数百个单独建模对象的世界。</li>
+</ul>
+<p>对于游戏工作室来说，更快的原型设计为开发人员提供了更大的创作自由度来并行探索想法。对于电影制作人来说，它可以使开发游戏与电影结合起来变得切实可行，随着故事的发展，双方互相通知对方。</p>
+<p>这是我们在两周内开发两款游戏时学到的东西。</p>
+<h3>将动画变成游戏</h3>
+<ul>
+<li>下载 CRITTERZ Mac 版（在新窗口中打开）</li>
+<li>下载 Windows 版 CRITTERZ（在新窗口中打开）</li>
+</ul>
+<p>注意：CRITTERZ 游戏是一个研究预览。性能可能会有所不同，并且游戏可能无法在所有设备上运行。文件大小约为 1.8 GB。</p>
+<p>动画短片 CRITTERZ 的制作工作室 Nativeforeign 目前正在与 Amersia 合作开发一部动画长片。 OpenAI 的一个小团队与电影制作人合作，利用制作中的素材和概念艺术，使用 GPT-Ada 在虚幻引擎中重新创建了电影中的岛屿。</p>
+<p>将动画电影改编成游戏需要创造一个玩家可以从任何角度探索的世界，以及能够对电影制作者从未动画化的情况做出反应的角色。 GPT-Ada 在视频理解、3D 建模和动画方面的进步帮助我们做到了这一点，同时保留了原始电影的视觉风格和个性。</p>
+<h3>斯凯岛和岛屿</h3>
+<p>我们希望玩家从影片的主角斯凯最初的几步中就认出她。</p>
+<p>根据电影片段和 2D 概念艺术，GPT-Ada 确定了斯凯动作的时机以及她手势的微妙之处。它利用这种理解来创建可玩的 3D 角色，生成决定她的外观和动作的几何形状、纹理、材质和动画。</p>
+<p>然后，GPT-Ada 可以利用这些动作来为 Skye 制作电影中从未出现过的场景的动画。例如，当斯凯从池塘里爬出来时，她会以与她在屏幕上移动的方式一致的方式甩干自己。</p>]]></description>
+    </item>
+    <item>
+      <title>保持在循环中：衡量人类对代理介导的人工智能研究的监督</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="false">2e3fd1f75ab663a3c3d39e04</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>OpenAI 官方新闻 | <a href="https://openai.com/index/human-oversight-of-ai-research">访问原网站</a></p>
+<h3>保持在循环中：衡量人类对代理介导的人工智能研究的监督</h3>
+<p>我们相信，人们必须始终掌控未来——包括人工智能发展的未来。如果我们继续扩展模型能力而不增强我们的理解能力，我们就有可能将塑造人工智能的关键决策转移到人工智能本身。做出基于证据的决策，尤其是有关安全和一致性的决策，对于减少失控风险非常重要。</p>
+<p>我们最近发布了关于 OpenAI 快速采用人工智能代理进行研究的报告，以及一篇关于保护人类理解的重要性的文章。今天，我们在这项工作的基础上，分享了对智能体在研究过程中做出的最有影响力的决策、人类研究人员如何监督它们以及研究人员对他们使用的系统的了解程度的调查。</p>
+<h3>要点</h3>
+<ul>
+<li>在 OpenAI，智能体不仅仅是为研究人员进行实验。他们越来越多地制定影响研究测试内容以及如何解释结果的设计决策。不包括批量工作流程，Codex 做出的研究设计决策数量从 4 月到 11 月增加了 16 倍，而流量则增加了 8 倍。</li>
+<li>当研究人员利用代理来开展工作时，他们可能很难理解代理所做的决策以及所依赖的系统的详细信息。我们要求 OpenAI 研究人员回答有关他们的代理在最近的 Codex 会议中所做的事情的多项选择题。对于个人认为最重要的正确决策，研究人员在 51% 的时间内正确选择了他们的代理人所做的事情（随机基线将产生 33% 的正确率）。</li>
+<li>当被问及内部研究系统如何运作时，最近加入的研究人员比任期较长的研究人员回答的问题更少。我们有兴趣看看未来会如何发展。</li>
+<li>代理人可以更好地进行监督。负责做出后续决策的员工表示，代理允许他们收集相关信息，同时保留对最终决策的责任。</li>
+</ul>
+<h3>从任务到决策</h3>
+<p>在 OpenAI，代理被广泛用于编写代码、运行实验和进行数据分析。在此过程中，智能体做出许多实施决策来完成研究人员的任务。在此过程中，代理人还可能做出改变实验测试内容的决定，从而改变结果的解释方式。了解代理做出的研究设计决策对于研究人员从实验中得出合理的结论尤其重要。</p>
+<p>为了衡量代理驱动设计决策的频率，我们在 4 月 1 日至 11 月 302 年间对超过 150,000 个内部上下文窗口 1 应用了提示分类器。由于代理采用率的增加，Codex 在 11 月份做出的设计决策比 4 月份多了 16 倍。在研究人员中，20% 的对话至少包含一项由代理驱动的设计决策。</p>
+<p>我们特别有兴趣了解这些决定的重要性。为此，我们将每个设计决策分为五个级别之一。</p>
+<ul>
+<li>个人判断（L1）：单一的研究自由度。例如，为实验设置超参数。</li></ul>
+]]></description>
+    </item>
+    <item>
+      <title>gmidave/ai-motion-studio：一体化 AI 动态图形和 3D 工作室工具包 — 38 个开源视频、3D、CAD、语音和音频工具，用于编码代理。作者：@GMIDave。</title>
+      <link>https://github.com/gmidave/ai-motion-studio</link>
+      <guid isPermaLink="false">93c7f153f66d68831f3f3361</guid>
+      <pubDate>Thu, 17 Dec 2026 21:32:42 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>GitHub 社区飙星榜 | <a href="https://github.com/gmidave/ai-motion-studio">访问原网站</a></p>
+<h3>人工智能动作工作室</h3>
+<p>将 Codex、Claude Code 或 Cursor 转变为工作室级动态图形、3D、VFX、编辑和音频管道 — 由 @GMIDave 策划和维护。</p>
+<p>AI Motion Studio 不是将 38 个相互冲突的多 GB 存储库（Node、Python、C/C++、Rust、Electron、CUDA 和混合 GPL/非商业许可证）供应到一个臃肿的存储库中，而是为您的编码代理提供了一个干净的控制平面：</p>
+<ul>
+<li>代理路由规则（AGENTS.md + CLAUDE.md），以便您的代理为每个镜头选择正确的引擎。</li>
+<li>6 种独立技能（技能/），涵盖动态图形、3D/CAD、AI 视频和高斯泼彩、编辑/导出、字幕和语音/音频。</li>
+<li>带有配置文件的模块化安装程序 (setup/install.sh)，因此您可以从 3 个核心工具开始，而不是 38 个。</li>
+<li>适用于 HyperFrames、Remotion、Three.js、Manim、Motion Canvas、Tone.js 和 CadQuery/trimesh 的可立即运行的入门模板 (templates/)。</li>
+<li>用于母带处理、自动字幕、背景剪切和 3D 网格检查的生产管道脚本 (pipelines/)。</li>
+<li>Blender MCP 配置 (mcp/mcp-config.example.json) 用于提示驱动的 3D 建模和渲染。</li>
+</ul>
+<h3>快速入门（从 Core 3 开始）</h3>
+<p>规则#1：从 HyperFrames + Remotion + FFmpeg 开始用于运动图形（当需要 3D 时添加 Blender MCP + Three.js + TRELLIS）。不要一次安装所有 38 个工具。</p>
+<pre><code>git clone https://github.com/gmidave/ai-motion-studio.git
+cd ai-motion-studio
+
+# 1. Check what is already installed on your machine
+./setup/install.sh --check
+
+# 2. Install the core motion stack (HyperFrames skills, Remotion CLI check, FFmpeg check)
+./setup/install.sh core
+
+# 3. Point your agent (Codex, Claude Code, or Cursor) at this repo
+#    It will automatically read AGENTS.md / CLAUDE.md and skills/</code></pre>
+<h3>安装配置文件</h3>
+<h3>Architecture</h3>
+<pre><code>ai-motion-studio/
+├── AGENTS.md                   # Agent routing for Codex / Cursor
+├── CLAUDE.md                   # Agent routing for Claude Code
+├── skills/                     # 6 modular agent skills
+│   ├── motion-graphics/        # HyperFrames, Remotion, Manim, Motion Canvas, MoviePy
+│   ├── 3d-and-cad/             # Blender MCP, Three.js, CAD, Open3D, MeshLab, trimesh
+│   ├── ai-video-and-splatting/ # ComfyUI, Wan2.2, TRELLIS, 3DGS, gsplat, LivePortrait
+│   ├── editing-and-export/     # FFmpeg, yt-dlp, OpenCut, LosslessCut, rembg
+│   ├── captions-and-subtitles/ # whisper.cpp word-level captions + FFmpeg burn-in
+│   └── voice-and-audio/        # Fish Speech, Chatterbox, AudioCraft, Tone.js, Demucs
+├── setup/install.sh            # Environment checker &amp; profile installer
+├── templates/                  # Starter projects (HyperFrames, Remotion, Three.js, Manim, Motion Canvas, Tone.js, CAD/trimesh)
+├── pipelines/                  # Runnable mastering, captioning, cutout, and GLB </code></pre>
+<h3>38 个工具堆栈</h3>
+<p>涵盖动态图形、3D/CAD、AI 视频、泼彩、编辑和音频的所有 38 个独特的开源存储库。完整的详细信息、堆栈和警告位于 docs/TOOLS.md 中。</p>
+<h3>动作和代码视频 (5)</h3>]]></description>
+    </item>
+    <item>
+      <title>我们从 6000 万次 AI 交互中学到的 3 件事</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
+      <guid isPermaLink="false">c196074364dab1beda18d8d3</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Google AI 官方博客 | <a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/">访问原网站</a></p>
+<h3>我们从 6000 万次 AI 交互中学到的 3 件事</h3>
+<p>我们最新的人工智能与经济 ATLAS 报告分析了 6000 万次去身份化交互，以展示人工智能如何重塑工作任务、帮助家庭以及适应当地经济。</p>
+<p>人工智能与经济研究项目联合负责人，首席经济学家办公室</p>
+<p>人工智能与经济研究项目联合负责人，技术与社会</p>
+<p>我们发布了 ATLAS 2.0 报告的新发现，分析了全球 6000 万次 AI 交互，以了解人们如何使用 Gemini 等工具。数据显示，年轻人在全球范围内领先，而超过 90% 的职业工人都使用人工智能来完成写作、数据分析和家庭维修等任务。阅读完整报告，探索人工智能如何塑造就业、学习和当地经济。</p>
+<ul>
+<li>我们的新研究分析了 151 个国家/地区的 6000 万次互动，以展示人工智能如何在全球传播。</li>
+<li>年轻人采用人工智能的速度是老年人的两倍，互联网接入推动了全球影响力。</li>
+<li>占全球就业人数 90% 的各职业工人使用人工智能进行写作、分析数据和规划。</li>
+<li>十分之九的对话关注日常活动，包括家务、当地工作和个人学习。</li>
+</ul>
+<p>我们分析了 6000 万次全球人工智能交互，以了解人们如何在日常生活中使用人工智能。我们的数据显示，大多数工作岗位的员工都使用人工智能来执行常见任务，例如编写文档、分析数据和规划项目。在工作场所之外，人们经常求助于人工智能工具来学习外语、修理车辆和管理家务。显然，人工智能正在迅速成为全球日常生活和工作的实用帮手。</p>
+<h3>探索其他风格：</h3>
+<p>人工智能实际上是如何出现在经济以及人们的日常生活中的？我们的报告《有用、无处不在、不均衡：谷歌人工智能与经济 ATLAS 2.0 的发现》中的新数据表明，人工智能正在劳动力和全球经济中稳步扩散，尤其是在年轻人中。人们使用人工智能的方式与当地生计、个人学习兴趣和解决日常障碍相关。然而，人工智能的传播并不均衡。我们的研究结果表明，互联网接入——而不是用户需求——是全球人工智能采用的最大障碍。上网的人更有可能使用人工智能，一旦开始，他们往往会在一生中使用它。</p>
+<p>ATLAS 2.0 扩大了我们 7 月份首次发布的规模和范围，利用了 Gemini 应用程序、搜索中的 AI 模式和 Gemini API 中的 6000 万次去识别化交互。该数据集比 ATLAS 1.0 大四倍，涵盖 151 个国家和 1,500 多个次国家、省和地区。新的视角涵盖了人工智能在全球不同工作中的使用如何不同、不同的角色如何共享共同的活动、成年人如何使用人工智能来保持学习，以及年龄组如何表现出不同的模式。</p>
+<p>数据告诉我们以下三件事：</p>
+<h3>1. 年轻人在全球采用率上处于领先地位。</h3>
+<p>在世界各地，人工智能的使用正变得越来越普遍。 ATLAS 数据显示，近 100 个国家/地区已进入“早期多数”采用阶段，这意味着至少 16% 的成年人口使用对话式人工智能。所有属于经济组织的国家......</p>]]></description>
+    </item>
+    <item>
+      <title>[分享创造] 做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2</title>
+      <link>https://www.v2ex.com/t/1266782#reply0</link>
+      <guid isPermaLink="false">a3978619ed22d155ee9ba9cc</guid>
+      <pubDate>Tue, 22 Dec 2026 14:51:07 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>V2EX 社区精选 | <a href="https://www.v2ex.com/t/1266782#reply0">访问原网站</a></p>
+<h3>做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2</h3>
+<p>大家好，我是 CodeGo 的站方，分享一下我们做的东西。</p>
+<p>用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。</p>
+<p>212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok / DeepSeek 都在里面。</p>
+<p>先说清楚：没有注册送额度。想先体验的话，进 TG 交流群 @codegoai_group，用 Bot @codegoai_bot 绑定站内账号，送 $2 体验额度。</p>
+<p>官网：https://codegoai.com</p>
+<p>另外，有闲置额度或渠道的朋友也可以上架卖。欢迎来看看，有问题群里直接问我。</p>]]></description>
+    </item>
+    <item>
+      <title>基米K3.2闪光灯</title>
+      <link>https://www.producthunt.com/products/kimi-ai-assistant</link>
+      <guid isPermaLink="false">3f7afa5f43e22265c07e46cc</guid>
+      <pubDate>Tue, 22 Dec 2026 02:49:14 +0000</pubDate>
+      <description><![CDATA[<p><strong>来源：</strong>Product Hunt 新品流 | <a href="https://www.producthunt.com/products/kimi-ai-assistant">访问原网站</a></p>
+<p>Kimi 的第一个日常工作 Flash 模型</p>]]></description>
+    </item>
+  </channel>
+</rss>

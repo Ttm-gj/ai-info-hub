@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F8FA" />
+  <meta name="description" content="AI 情报站：纯净白昼阅读与信息收集工作台" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>AI 情报站</title>
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="workspace" id="workspace">
+    <!-- Left Vertical Navigation Orb Rail (Shared across Mobile & Desktop) -->
+    <aside class="orb-rail" aria-label="板块导航">
+      <div class="orb-stack" id="orbList" role="tablist" aria-orientation="vertical"></div>
+      <div class="orb-rail-bottom">
+        <button class="orb-btn orb-add" id="openAddModalBtn" type="button" aria-label="新增收集主题" title="新增需要收集的信息">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Article Stream Column (Takes maximum screen space) -->
+    <section class="stream-column" aria-label="文章列表">
+      <!-- Ultra-compact Top Bar -->
+      <header class="compact-header">
+        <div class="header-title-group">
+          <h1 class="channel-heading" id="channelHeading">AI 精选</h1>
+          <button class="sort-toggle-btn" id="sortToggleBtn" type="button" title="排序方式">
+            <span id="sortLabel">按热度</span>
+          </button>
+        </div>
+        <div class="header-tools">
+          <button class="install-chip hidden" id="installPwaBtn" type="button">装到桌面</button>
+          <button class="quiet-icon-btn" id="toggleSearchBtn" type="button" aria-label="搜索文章" title="搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.5" y2="16.5"/></svg>
+          </button>
+          <button class="quiet-icon-btn" id="refreshBtn" type="button" aria-label="刷新数据" title="刷新">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+          </button>
+          <button class="quiet-icon-btn" id="openFeedsBtn" type="button" aria-label="采集源状态" title="信源状态">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Collapsible Lightweight Search Row -->
+      <div class="search-drawer hidden" id="searchDrawer">
+        <div class="search-box">
+          <input id="searchInput" type="search" inputmode="search" placeholder="筛选标题、中文内容或来源…" autocomplete="off" aria-label="搜索文章" />
+          <button class="clear-btn hidden" id="clearSearchBtn" type="button" aria-label="清空搜索">清空</button>
+        </div>
+      </div>
+
+      <!-- Contextual Bar shown only inside '待提取' Queue -->
+      <div class="queue-bar hidden" id="extractQueueBar">
+        <span class="queue-note" id="queueNote">已选待提取素材，可供后续写作 Agent 使用</span>
+        <div class="queue-actions">
+          <button class="quiet-pill" id="copyQueueMdBtn" type="button">复制 Markdown</button>
+          <button class="quiet-pill" id="exportQueueJsonBtn" type="button">导出 JSON</button>
+        </div>
+      </div>
+
+      <!-- Article Feed List -->
+      <main class="article-list" id="articleList" aria-live="polite"></main>
+
+      <!-- Bottom-Right Dock Bar (Aligned horizontally with Left Rail '+') -->
+      <footer class="bottom-dock" aria-label="收藏与待提取入口">
+        <button class="dock-btn" id="dockFavBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>收藏</span>
+          <span class="dock-count" id="favCount">0</span>
+        </button>
+        <button class="dock-btn" id="dockExtractBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg>
+          <span>待提取</span>
+          <span class="dock-count" id="extractCount">0</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- Desktop Right Reading Canvas (Unified Daylight Minimalist Style) -->
+    <aside class="desktop-reader" id="desktopReader" aria-label="桌面端全文阅读区">
+      <div class="reader-bar" id="readerBar">
+        <span class="reader-meta-hint" id="readerMetaHint">点击左侧任意文章阅读完整中文内容</span>
+        <div class="reader-bar-actions hidden" id="readerBarActions">
+          <button class="card-act-btn" id="readerFavBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>收藏</span>
+          </button>
+          <button class="card-act-btn" id="readerExtractBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/></svg>
+            <span>提取</span>
+          </button>
+          <a class="card-act-btn" id="readerOriginLink" href="#" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span>原网页</span>
+          </a>
+        </div>
+      </div>
+      <div class="reader-canvas" id="readerCanvas">
+        <div class="reader-placeholder">
+          <p>选择左侧文章即可在此浏览完整中文正文，或在卡片内直接点击「展开全文」。</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Modal: '+' Add New Collection Topic / Orb -->
+  <div class="modal-mask hidden" id="addTopicModal" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <h2 id="addModalTitle">新增收集板块</h2>
+        <button class="quiet-icon-btn" data-close="addTopicModal" type="button" aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-content">
+        <form id="addTopicForm" class="clean-form">
+          <div class="field">
+            <label for="orbShortInput">导航球简称（1~2 字）</label>
+            <input id="orbShortInput" type="text" maxlength="2" placeholder="例如：具身、论文、游戏" required />
+          </div>
+          <div class="field">
+            <label for="orbNameInput">板块名称</label>
+            <input id="orbNameInput" type="text" placeholder="例如：具身智能与机器人" required />
+          </div>
+          <div class="field">
+            <label for="orbQueryInput">收集关键词（空格分隔，支持中英文）</label>
+            <input id="orbQueryInput" type="text" placeholder="例如：embodied AI robotics VLA 具身智能" required />
+          </div>
+          <button class="submit-soft-btn" type="submit">添加到左侧导航球</button>
+        </form>
+
+        <div class="section-sub">已有板块</div>
+        <div class="topic-manage-list" id="topicManageList"></div>
+
+        <details class="sync-details">
+          <summary>手机端同步至 GitHub 云端（可选）</summary>
+          <p class="hint-text">填写你的 GitHub 仓库与访问令牌（仅保存在当前设备），可直接在手机新增云端采集词并触发抓取。</p>
+          <div class="field">
+            <label for="ghRepoInput">仓库（用户名/仓库名）</label>
+            <input id="ghRepoInput" type="text" placeholder="yourname/ai-info-hub" />
+          </div>
+          <div class="field">
+            <label for="ghTokenInput">GitHub Token</label>
+            <input id="ghTokenInput" type="password" placeholder="github_pat_..." />
+          </div>
+          <div class="sync-row">
+            <button class="quiet-pill" id="saveSyncBtn" type="button">保存配置</button>
+            <button class="quiet-pill" id="triggerCloudBtn" type="button">触发云端抓取</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Source Health -->
+  <div class="modal-mask hidden" id="feedsModal" role="dialog" aria-modal="true" aria-labelledby="feedsTitle">
+    <div class="modal-panel modal-panel-wide">
+      <div class="modal-top">
+        <h2 id="feedsTitle">采集源状态</h2>
+        <button class="quiet-icon-btn" data-close="feedsModal" type="button" aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-content">
+        <p class="hint-text" id="feedsSummary">正在读取采集状态…</p>
+        <div class="table-scroll">
+          <table class="clean-table">
+            <thead><tr><th>信息源</th><th>状态</th><th>条数</th></tr></thead>
+            <tbody id="feedsTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="soft-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

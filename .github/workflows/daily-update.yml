@@ -1,0 +1,64 @@
+name: Daily AI Info Hub Update & Deploy
+
+on:
+  schedule:
+    # 每天北京时间 08:00 (UTC 00:00) 和 20:00 (UTC 12:00) 自动采集翻译并更新手机端
+    - cron: '0 0,12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'backend/**'
+      - 'frontend/**'
+      - '.github/workflows/daily-update.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore SQLite translation cache
+        uses: actions/cache@v4
+        with:
+          path: backend/data/hub.db
+          key: ai-info-hub-db-${{ github.run_id }}
+          restore-keys: |
+            ai-info-hub-db-
+
+      - name: Collect latest AI, GitHub Rising & AIGC Video feeds and translate to Chinese
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUTF8: '1'
+        run: |
+          python backend/collector.py
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload PWA static bundle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './frontend'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
